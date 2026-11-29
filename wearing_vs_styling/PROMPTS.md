@@ -91,6 +91,8 @@
 | K1 | 0.0s | 양쪽 동일 출발 착장 (마스터 이미지) |
 | K2 | 2.5s | 셔츠·가방 벗음, 신발 벗는 중 |
 | K3 | 5.0s | 베이비티 인넣 + 맨발 |
+| K3.5 | (5.8s) | 허리 접고 양손으로 허리밴드 잡음, 트임 옆 — C3 점프컷용 추가 |
+| K4a | (5.8s) | K3.5와 동일, 트임만 정면 — C3 점프컷용 추가 |
 | K4 | 6.5s | 스커트 접고 트임 정면 |
 | K5 | 8.5s | 크롭 가디건 잠금 |
 | K6 | 11.0s | 스니커즈 + 머리 묶기(포니테일) |
@@ -221,6 +223,50 @@ Layout: LEFT figure centred at 25% of frame width, RIGHT figure centred at 75%; 
 LEFT figure (WEARING) wears: oversized white heavyweight cotton crew-neck T-shirt with dropped shoulders, hip length, untucked and loose; over it an unbuttoned oversized light-grey fine-pinstripe cotton button-down shirt, sleeves loosely pushed below the elbows, hem at upper thigh, open front hanging straight; black ribbed-knit midi pencil skirt, mid-calf length, high elastic waistband, side slit on the right thigh; minimal white smooth-leather low-top sneakers; small ivory smooth-leather dome bag on a thin strap worn crossbody from left shoulder to right hip; black-lens thin-metal-frame sunglasses on her face. Pose: standing neutral, hands down beside the bag, looking at camera.
 
 RIGHT figure (STYLING) wears: fitted white cotton baby tee with short cap sleeves, waist length, neatly tucked into a black ribbed-knit midi pencil skirt, mid-calf length, high waistband smooth and unfolded, its slit sitting at her right side seam so it is not visible from the front; barefoot; no sunglasses, no bag, no outer layer. Pose: standing straight and symmetrical, feet hip-width apart, arms relaxed at her sides, looking at camera. Clean minimal silhouette with a defined waist.
+
+Physics and anatomy: each body's weight sits over its supporting foot with a believable centre of mass; feet make solid contact with the tiles and cast soft contact shadows; garments hang under real gravity with true fabric weight (crisp light cotton shirting, soft cotton jersey tees, heavy ribbed knit skirt that hugs the hips and drapes straight, soft fine-gauge knit cardigan); folds and tension follow the pose and fabric never clips through skin; hands have five correctly jointed fingers with visible contact and grip on anything they hold; long hair falls naturally with gravity over the shoulders.
+
+Avoid: any text, letters, captions, logos, brand marks or watermark; curtains, artwork, outlets or furniture; extra people; the two figures looking different from each other; clothing or shoes from @image1; warped hands, extra fingers, distorted or missing limbs or feet, floating objects, clothing clipping, plastic skin, oversaturation, blur.
+```
+
+### K3.5 — 허리 접고 허리밴드 잡기 (C3 점프컷용 추가 키프레임)
+레퍼런스: @image1 = model_reference.webp, @image2 = K1
+```
+@image2 is the master keyframe K1: keep the background, lighting, camera framing, scale and floor positions, the LEFT figure's outfit and both faces exactly as in @image2; change only the poses and the RIGHT figure's outfit as described below.
+
+Photorealistic vertical 9:16 full-body fashion photograph, 1080x1920, a single still frame from a split-screen styling reel. Locked tripod, camera at hip height (1.05 m), perfectly level and frontal, 26mm-equivalent lens, deep focus, both full bodies sharp from head to toe, nothing cropped. Clean, calm beige monochrome look, true-to-life skin texture, no beauty filter.
+
+Background: Minimal architectural interior matching the background of @image1: the back wall is a seamless warm greige limestone-textured plaster surface with soft cloudy mottling and very fine pores, matte finish; no artwork, no outlets, no windows, no curtains, no furniture. At the far left edge (0–6% of frame width) a perpendicular side wall in the same stone forms a clean inside corner, marked by a thin vertical recessed shadow line. The wall meets the floor along a crisp straight horizontal line at 77% of frame height, with a slim recessed shadow gap and no baseboard. Floor: large-format square light beige-grey stone tiles (about 60 cm) with soft cloudy veining, matte-honed finish and hairline grout lines receding in gentle perspective. Lighting: soft, even, diffused frontal daylight as if from a large overcast window behind the camera, about 5200K neutral-warm, very low contrast, no hard shadows, only soft contact shadows under each foot and faint soft shading in the left corner.
+
+Model: @image1 is the model and background reference: match the woman's identity (face, hair, skin tone, body proportions) and the room from @image1; do NOT copy its clothing, shoes or poses. The same woman appears twice side by side (identical twin composite), exactly matching @image1: East Asian woman in her mid-20s, tall and slender with long legs and narrow shoulders, about 168 cm; fair, clear porcelain skin with a soft natural glow; long dark-brown hair falling past the chest in soft loose waves with a centre part and face-framing front strands; soft natural straight brows, gentle almond eyes, small nose, soft rosy-pink lips; minimal natural makeup; small silver hoop earrings and a delicate thin gold pendant necklace; natural short nails. Both faces, hair and bodies are identical to each other.
+
+Layout: LEFT figure centred at 25% of frame width, RIGHT figure centred at 75%; both stand on the tile floor about 0.6 m in front of the wall with feet at 88% of frame height and the top of the head at 30% of frame height, same scale, about 1.2 m apart, bodies facing camera. The top 25% of the frame is clean empty wall, reserved for text added later in editing.
+
+LEFT figure (WEARING) wears: oversized white heavyweight cotton crew-neck T-shirt with dropped shoulders, hip length, untucked and loose; over it an unbuttoned oversized light-grey fine-pinstripe cotton button-down shirt, sleeves loosely pushed below the elbows, hem at upper thigh, open front hanging straight; black ribbed-knit midi pencil skirt, mid-calf length, high elastic waistband, side slit on the right thigh; minimal white smooth-leather low-top sneakers; small ivory smooth-leather dome bag on a thin strap worn crossbody from left shoulder to right hip; black-lens thin-metal-frame sunglasses on her face. Pose: head tilting down toward her bag, long wavy hair starting to fall forward over one shoulder, both hands touching the bag.
+
+RIGHT figure (STYLING) wears: fitted white cotton baby tee with short cap sleeves, waist length, neatly tucked into the same black ribbed-knit midi pencil skirt with the waistband folded over once into a neat 4 cm band at the natural waist; its slit still sits at her right side seam, so no slit is visible from the front; barefoot; no sunglasses, no bag, no outer layer. Pose: standing square to the camera, feet hip-width apart, both hands gripping the folded waistband at her hips (thumbs inside the band, fingers outside), elbows slightly out, chin slightly down, looking at her waistband.
+
+Physics and anatomy: each body's weight sits over its supporting foot with a believable centre of mass; feet make solid contact with the tiles and cast soft contact shadows; garments hang under real gravity with true fabric weight (crisp light cotton shirting, soft cotton jersey tees, heavy ribbed knit skirt that hugs the hips and drapes straight, soft fine-gauge knit cardigan); folds and tension follow the pose and fabric never clips through skin; hands have five correctly jointed fingers with visible contact and grip on anything they hold; long hair falls naturally with gravity over the shoulders.
+
+Avoid: any text, letters, captions, logos, brand marks or watermark; curtains, artwork, outlets or furniture; extra people; the two figures looking different from each other; clothing or shoes from @image1; warped hands, extra fingers, distorted or missing limbs or feet, floating objects, clothing clipping, plastic skin, oversaturation, blur.
+```
+
+### K4a — K3.5와 동일, 트임만 정면 (C3 점프컷용 추가 키프레임)
+레퍼런스: @image1 = model_reference.webp, @image2 = **K3.5** (K1 아님)
+```
+@image2 is keyframe K3.5. Reproduce @image2 exactly — same background, lighting, framing, both women, both poses, hands, hair, the LEFT figure's entire outfit and the RIGHT figure's tee — and change ONE thing only: the RIGHT figure's black skirt has been rotated around her waist so its slit now sits exactly at centre-front, opening from the hem to mid-thigh with a narrow vertical gap showing a sliver of both knees. The folded 4 cm waistband band, skirt length and fit stay identical. Her body still faces the camera square on.
+
+Photorealistic vertical 9:16 full-body fashion photograph, 1080x1920, a single still frame from a split-screen styling reel. Locked tripod, camera at hip height (1.05 m), perfectly level and frontal, 26mm-equivalent lens, deep focus, both full bodies sharp from head to toe, nothing cropped. Clean, calm beige monochrome look, true-to-life skin texture, no beauty filter.
+
+Background: Minimal architectural interior matching the background of @image1: the back wall is a seamless warm greige limestone-textured plaster surface with soft cloudy mottling and very fine pores, matte finish; no artwork, no outlets, no windows, no curtains, no furniture. At the far left edge (0–6% of frame width) a perpendicular side wall in the same stone forms a clean inside corner, marked by a thin vertical recessed shadow line. The wall meets the floor along a crisp straight horizontal line at 77% of frame height, with a slim recessed shadow gap and no baseboard. Floor: large-format square light beige-grey stone tiles (about 60 cm) with soft cloudy veining, matte-honed finish and hairline grout lines receding in gentle perspective. Lighting: soft, even, diffused frontal daylight as if from a large overcast window behind the camera, about 5200K neutral-warm, very low contrast, no hard shadows, only soft contact shadows under each foot and faint soft shading in the left corner.
+
+Model: @image1 is the model and background reference: match the woman's identity (face, hair, skin tone, body proportions) and the room from @image1; do NOT copy its clothing, shoes or poses. The same woman appears twice side by side (identical twin composite), exactly matching @image1: East Asian woman in her mid-20s, tall and slender with long legs and narrow shoulders, about 168 cm; fair, clear porcelain skin with a soft natural glow; long dark-brown hair falling past the chest in soft loose waves with a centre part and face-framing front strands; soft natural straight brows, gentle almond eyes, small nose, soft rosy-pink lips; minimal natural makeup; small silver hoop earrings and a delicate thin gold pendant necklace; natural short nails. Both faces, hair and bodies are identical to each other.
+
+Layout: LEFT figure centred at 25% of frame width, RIGHT figure centred at 75%; both stand on the tile floor about 0.6 m in front of the wall with feet at 88% of frame height and the top of the head at 30% of frame height, same scale, about 1.2 m apart, bodies facing camera. The top 25% of the frame is clean empty wall, reserved for text added later in editing.
+
+LEFT figure (WEARING) wears: oversized white heavyweight cotton crew-neck T-shirt with dropped shoulders, hip length, untucked and loose; over it an unbuttoned oversized light-grey fine-pinstripe cotton button-down shirt, sleeves loosely pushed below the elbows, hem at upper thigh, open front hanging straight; black ribbed-knit midi pencil skirt, mid-calf length, high elastic waistband, side slit on the right thigh; minimal white smooth-leather low-top sneakers; small ivory smooth-leather dome bag on a thin strap worn crossbody from left shoulder to right hip; black-lens thin-metal-frame sunglasses on her face. Pose: head tilting down toward her bag, long wavy hair starting to fall forward over one shoulder, both hands touching the bag.
+
+RIGHT figure (STYLING) wears: fitted white cotton baby tee with short cap sleeves, waist length, neatly tucked into the same black ribbed-knit midi pencil skirt with the waistband folded over once into a neat 4 cm band and the skirt rotated so the slit sits exactly centre-front, opening from the hem to mid-thigh; barefoot; no sunglasses, no bag, no outer layer. Pose: standing square to the camera, feet hip-width apart, both hands gripping the folded waistband at her hips (thumbs inside the band, fingers outside), elbows slightly out, chin slightly down, looking at her waistband.
 
 Physics and anatomy: each body's weight sits over its supporting foot with a believable centre of mass; feet make solid contact with the tiles and cast soft contact shadows; garments hang under real gravity with true fabric weight (crisp light cotton shirting, soft cotton jersey tees, heavy ribbed knit skirt that hugs the hips and drapes straight, soft fine-gauge knit cardigan); folds and tension follow the pose and fabric never clips through skin; hands have five correctly jointed fingers with visible contact and grip on anything they hold; long hair falls naturally with gravity over the shoulders.
 
@@ -379,46 +425,61 @@ Physics: physically accurate motion and cloth simulation with real gravity and i
 Avoid: camera movement, zoom, cuts to close-up, any text, captions, subtitles, logos, brand marks or watermark, curtains, artwork, outlets or furniture, extra people, merged figures, the two figures looking different from each other, outfit swapping between left and right, clothing or shoes from the reference image, warped hands, extra fingers, floating objects, clothing clipping, melting or morphing fabric, distorted legs, missing feet, plastic skin, oversaturation, blur, low resolution.
 ```
 
-**C3: @image1 = K3, @image2 = K4 · 길이 5초 (원본 5–6.5s) — 재작성**
+**C3: K3 → K4 (원본 5–6.5s) — 재설계: 스커트 회전은 생성하지 않고 편집으로 만든다**
 
-> 첫 생성본 분석: 허리 접기는 됐는데 스커트가 돌지 않았어요. 2초쯤 트임이 정면에 **스르륵 생겨났고**, 3초쯤에는 스커트 대신 **몸 전체가 옆으로 돌았어요.** "twist the skirt around her hips"를 몸을 트는 동작으로 해석한 거예요.
-> 고친 점: ① 접기와 돌리기를 시간대로 분리 ② 손 동작을 구체적으로(양손으로 허리밴드를 잡고 반지 돌리듯 3번 끊어 당기기) ③ 트임이 이동하는 경로를 화면 기준으로 지정 ④ "몸은 정면 고정, 트임은 갑자기 생기지 않음" 명시 ⑤ 동작을 프롬프트 앞쪽에 배치하고 길이 축소. 프롬프트가 너무 길면 뒤쪽 동작이 약해지거나 잘릴 수 있어서, 얼굴·배경·옷은 @image1/@image2에 맡기고 고정 문구는 짧게 넣었어요.
+> **왜 계속 안 되나:** 영상 모델은 옷을 몸 표면에 붙은 무늬처럼 다룹니다. 그래서 "옷만 몸을 기준으로 돌아가는" 동작은 프롬프트를 아무리 고쳐도 거의 안 나와요. 트임이 그 자리에 스르륵 생기거나, 몸이 같이 돌아갑니다. 원본 영상도 이 구간은 실제 회전 없이 **숨은 점프컷**(6.0초 → 6.5초)으로 처리했어요.
+> 그래서 회전 자체를 생성시키지 않는 두 가지 방법으로 바꿨습니다.
 
-**C3-A (트임이 눈에 보이게 돌아가는 버전, 먼저 시도)**
+#### 방법 1 (추천): 점프컷 분할 — 성공률 가장 높음
+같은 포즈(양손으로 접은 허리밴드를 잡은 자세)에서 **트임 위치만 다른 키프레임 2장**을 만들고, 클립 2개를 그 지점에서 잘라 붙입니다. 포즈가 같아서 컷을 붙이면 순간적으로 휙 돌린 것처럼 보여요.
+
+1. 이미지 2장 추가 생성 (3장의 **K3.5**, **K4a** 프롬프트)
+   - K3.5: 허리 접고 양손으로 허리밴드 잡음, 트임은 아직 옆(안 보임)
+   - K4a: K3.5와 완전히 같은데 트임만 정면 중앙 → K3.5를 @image2로 넣고 편집
+2. 클립 2개 생성 (아래 C3a, C3b)
+3. 편집: C3a 끝 → C3b 시작을 바로 붙이고, 이음새에 **2~3프레임 휩/스핀 블러 전환 + 휙(whoosh) 효과음**을 비트에 맞춰 넣기. 두 클립 합쳐 1.5~2초가 되도록 1.5배속 정도.
+
+**C3a: @image1 = K3, @image2 = K3.5 · 길이 2초**
 ```
-@image1 = opening frame (keyframe K3), @image2 = closing frame (keyframe K4). One continuous 5-second locked-off shot, vertical 9:16, no camera movement, no cuts. Keep the room, lighting, framing, both women's faces and every garment exactly as in @image1 and @image2.
+@image1 = opening frame (keyframe K3), @image2 = closing frame (keyframe K3.5). One continuous 2-second locked-off shot, vertical 9:16, no camera movement, no cuts. Keep the room, lighting, framing, both women's faces and every garment exactly as in @image1 and @image2.
 
-RIGHT woman: the SKIRT rotates around her body, her BODY does not rotate.
-0.0–1.2s: she hooks both thumbs inside the waistband and folds it down once into a neat 4 cm black band. The slit is still hidden at her right side seam (the camera-left edge of the skirt).
-1.2–3.8s: she grips the folded waistband with both hands, one at each hip. In three short, deliberate tugs, like turning a ring on a finger, her right hand pushes the fabric forward toward her navel while her left hand pulls the fabric back around her left hip. Each tug slides the whole skirt about 30 degrees around her waist: the slit first shows as a thin vertical opening at the camera-left edge of the skirt, then sits over the front of her right thigh, then reaches exact centre-front. The hem and side seams travel together with the waistband.
-3.8–5.0s: she smooths the skirt down with both palms, the heavy rib knit settles straight, then she plants both hands on her hips, elbows out, chin up, ending exactly like @image2: slit at centre-front from hem to mid-thigh, a narrow gap showing a sliver of both knees.
-Throughout, her shoulders, chest, hips, knees and bare feet stay square to the camera; she never turns, twists her torso, shifts her stance or steps. The tucked white baby tee stays tucked and still.
+RIGHT woman: she hooks both thumbs inside the front of her skirt waistband and rolls it down once, all the way around, into a neat 4 cm black fold band at her natural waist; then she keeps gripping the folded band at both hips (thumbs inside, fingers outside), elbows slightly out, looking down at her waist, ending exactly like @image2. The skirt does not rotate and no slit is visible from the front. Her body stays square to the camera and her bare feet stay planted.
 
-LEFT woman: outfit unchanged (open grey pinstripe shirt, white tee, black side-slit midi skirt, white sneakers, ivory crossbody bag, sunglasses). She only tilts her head down to look at her bag, long wavy hair falling forward over one shoulder.
+LEFT woman: outfit unchanged (open grey pinstripe shirt over a white tee, black side-slit midi skirt, white sneakers, ivory crossbody bag, sunglasses). She slowly tilts her head down toward her bag, long wavy hair starting to fall forward over one shoulder, both hands touching the bag.
 
-Physics: the heavy ribbed knit hugs the hips and turns with slight friction; small diagonal drag folds appear with each tug and relax after it; fingers visibly grip the fabric; nothing clips through the body; feet stay planted with soft contact shadows.
+Physics: the ribbed knit stretches slightly as it rolls and springs back flat; the fold band sits even all the way around; fingers visibly grip the fabric; nothing clips through the body; soft contact shadows under the feet.
 
-Avoid: the body or torso turning, the slit fading in, popping in or jumping, a second slit, the skirt changing length or shape, camera movement, cuts, text, logos, extra people, warped hands.
-```
-
-**C3-B (A가 계속 실패할 때: 원본처럼 빠르게 '휙' 돌리는 버전)**
-원본 영상도 이 구간은 숨은 점프컷이라, 빠른 한 번의 비틀기 + 모션블러로 처리하면 성공률이 높아요.
-```
-@image1 = opening frame (keyframe K3), @image2 = closing frame (keyframe K4). One continuous 5-second locked-off shot, vertical 9:16, no camera movement. Keep the room, lighting, framing, both women's faces and every garment exactly as in @image1 and @image2.
-
-RIGHT woman:
-0.0–1.5s: she hooks both thumbs inside the waistband and folds it down once into a neat 4 cm black band; the slit is hidden at her right side seam.
-1.5–2.5s: she grips the folded waistband at both hips, pauses, then gives the skirt ONE quick sharp twist (about 0.3 seconds), her right hand snapping forward toward her navel and her left hand snapping back; the skirt whips around her waist with motion blur on the fabric only, and when the blur clears the slit sits exactly at centre-front. Her body stays square to the camera; only the skirt spins.
-2.5–5.0s: she tugs the hem once to straighten it, the heavy knit settles, then she plants both hands on her hips, elbows out, chin up, ending exactly like @image2: slit centre-front from hem to mid-thigh.
-
-LEFT woman: outfit unchanged (open grey pinstripe shirt, white tee, black side-slit midi skirt, white sneakers, ivory crossbody bag, sunglasses). She only tilts her head down to look at her bag, hair falling forward.
-
-Physics: the twist has real momentum, the hem flares slightly and swings back once before settling; fingers grip the fabric; feet stay planted; nothing clips.
-
-Avoid: the body or torso turning, the slit slowly fading in, a second slit, the skirt changing length or shape, camera movement, text, logos, extra people, warped hands.
+Avoid: a slit appearing, the skirt turning, the body or torso turning, camera movement, cuts, text, logos, extra people, warped hands, extra fingers.
 ```
 
-- 생성 팁: 프롬프트 자동 보강은 꼭 끄세요. A/B 모두 2~3번 뽑아서 고르는 걸 추천해요. 그래도 몸이 돌면 맨 위 문단에 `Her body is frozen facing the camera like a mannequin; only her hands and the skirt move.`를 추가하세요.
+**C3b: @image1 = K4a, @image2 = K4 · 길이 2초**
+```
+@image1 = opening frame (keyframe K4a), @image2 = closing frame (keyframe K4). One continuous 2-second locked-off shot, vertical 9:16, no camera movement, no cuts. Keep the room, lighting, framing, both women's faces and every garment exactly as in @image1 and @image2.
+
+RIGHT woman: she starts with both hands gripping the folded waistband at her hips and the slit already at centre-front. She gives the waistband one small final tug to settle it, the hem swings slightly and settles, then she slides both hands onto her hips, elbows out, lifts her chin and looks at the camera with a confident expression, ending exactly like @image2. The slit stays exactly at centre-front the whole time, from hem to mid-thigh; the skirt never moves around her body. Her body stays square to the camera and her bare feet stay planted.
+
+LEFT woman: outfit unchanged (open grey pinstripe shirt over a white tee, black side-slit midi skirt, white sneakers, ivory crossbody bag, sunglasses). Head tilted down looking at her bag, long wavy hair falling forward over one shoulder and partly across her sunglasses, both hands on the bag.
+
+Physics: the heavy rib knit swings a little after the tug and settles straight; the two slit edges part naturally showing a sliver of both knees; fingers visibly grip the fabric; nothing clips; soft contact shadows under the feet.
+
+Avoid: the slit moving, disappearing or doubling, the skirt changing length or shape, the body turning, camera movement, cuts, text, logos, extra people, warped hands, extra fingers.
+```
+
+#### 방법 2: 제자리 한 바퀴 턴으로 가리기 — 이미지 추가 없이
+옷이 혼자 도는 건 못 해도, **사람이 한 바퀴 도는 동작**은 영상 모델이 잘 만듭니다. 등을 보이는 순간에 트임 위치가 바뀌게 해서 회전을 감춰요. 원본과 동작은 다르지만 릴스 전환으로는 자연스러워요.
+
+**C3-SPIN: @image1 = K3, @image2 = K4 · 길이 3초**
+```
+@image1 = opening frame (keyframe K3), @image2 = closing frame (keyframe K4). One continuous 3-second locked-off shot, vertical 9:16, no camera movement, no cuts. Keep the room, lighting, framing, both women's faces and every garment exactly as in @image1 and @image2.
+
+RIGHT woman: 0.0–1.0s she hooks both thumbs inside her skirt waistband and rolls it down once into a neat 4 cm black fold band. 1.0–2.0s she does one quick, playful full 360-degree turn on the spot on the balls of her bare feet, arms slightly out; her long wavy hair and the skirt hem flare outward; her back faces the camera for a moment, and when she comes around to face the camera again the slit sits exactly at centre-front. 2.0–3.0s she stops square to the camera, the hem swings and settles, and she plants both hands on her hips, elbows out, chin up, confident expression, ending exactly like @image2: slit centre-front from hem to mid-thigh.
+
+LEFT woman: outfit unchanged (open grey pinstripe shirt over a white tee, black side-slit midi skirt, white sneakers, ivory crossbody bag, sunglasses). She stays in place and tilts her head down toward her bag, hair falling forward over one shoulder.
+
+Physics: the turn has real momentum and centrifugal flare in the hair and hem, then settles; she turns around her own vertical axis and finishes on the same floor spot; feet pivot without sliding; nothing clips.
+
+Avoid: the slit fading in while she faces the camera, a second slit, the skirt changing length, the LEFT woman moving or turning, camera movement, cuts, text, logos, extra people, warped hands.
+```
 
 **C4: @image1 = K4, @image2 = K5 · 길이 2초 (원본 6.5–8.5s)**
 ```
@@ -502,6 +563,7 @@ Avoid: camera movement, zoom, cuts to close-up, any text, captions, subtitles, l
 ```
 
 ### 4-C. 최소 구성 (키프레임 4장 · 5초 × 3클립)
+> ⚠️ 클립2(K3→K5)에는 스커트 회전이 들어 있어 같은 문제가 생깁니다. 이 구간은 4-B의 C3 방법 1(점프컷) 또는 방법 2(턴)로 따로 만드는 걸 권장해요.
 마찬가지로 @image1 = 시작, @image2 = 끝 두 장만 올립니다.
 
 **클립1: @image1 = K1, @image2 = K3 · 길이 5초**
