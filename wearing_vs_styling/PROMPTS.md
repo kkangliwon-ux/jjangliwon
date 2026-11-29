@@ -31,7 +31,7 @@
 - 하의: 블랙 립니트 미디 펜슬 스커트, 종아리 중간 길이, **옆트임**(오른쪽 허벅지 옆)
 - 신발: 미니멀 화이트 가죽 로우탑 스니커즈
 - 가방: 아이보리 미니 돔(볼링) 크로스백, 가는 끈을 몸에 사선으로
-- 액세서리: 블랙 렌즈 금속테 선글라스, 단발 보브(어깨 위, 다크 브라운), 레드 립
+- 액세서리: 블랙 렌즈 금속테 선글라스 (원본 모델의 단발·레드립은 사용하지 않음 → 제공 모델 기준)
 
 **최종 스타일링 착장 (STYLING / 14초 오른쪽)**
 - 상의: 딱 붙는 화이트 베이비 티(짧은 캡슬리브, 허리선 길이, 스커트에 넣음)
@@ -103,7 +103,7 @@
 - **추가 권장 1장 — 아이템 레퍼런스 시트**(K0): 출발 착장과 최종 착장의 모든 아이템을 흰 배경에 펼친 이미지입니다. "Elements / Ingredients / 레퍼런스 이미지" 칸에 같이 넣으면 옷 디테일이 잘 유지됩니다.
 
 ### 제작 순서 (일관성 핵심)
-1. **K1을 먼저 완성**합니다. 본인 모델 사진이 있으면 얼굴 레퍼런스로 넣으세요.
+1. **K1을 먼저 완성**합니다. 제공 모델 이미지(`model_reference.webp`)를 얼굴·체형 레퍼런스로 넣고, 옷과 배경은 프롬프트대로 바뀌게 합니다. 모델 이미지를 그대로 편집 입력으로 쓰면 옷·배경이 남기 쉬우니 **K1만큼은 "레퍼런스(캐릭터) 이미지" 칸**에 넣으세요.
 2. K2~K7은 **K1을 입력 이미지로 넣고 편집(image edit)** 방식으로 만듭니다: "배경, 카메라, 왼쪽 인물은 그대로, 오른쪽 인물만 ○○로 변경".
 3. 왼쪽 인물은 K1에서 팔·머리 위치만 조금씩 바꿉니다(옷은 절대 안 바뀜).
 4. 텍스트(타이틀·라벨)는 **생성하지 말고 편집 앱에서 얹으세요.** AI가 만든 글자는 프레임마다 흔들립니다. 프롬프트에도 "no text"를 넣어 두었습니다.
@@ -118,9 +118,14 @@
 Vertical 9:16 split-screen fashion reel, 1080x1920, 30fps. One continuous locked-off tripod shot, absolutely no camera movement, no zoom, no pan, no handheld shake. Camera at hip height (1.05 m), perfectly level, frontal, 26mm-equivalent lens, deep focus, both full bodies sharp head to toe. Minimal neutral room: light warm-grey matte walls, white baseboard, a small white wall outlet low on the right wall, a grey-beige softly patterned low-pile carpet. Left edge of frame (0–20% width): floor-to-ceiling beige linen pinch-pleat curtains on a slim black rod, gentle vertical folds, motionless. Back wall, centre-left (25–37% width, 26–40% height): a framed print with thin champagne-silver frame, cream background, abstract brown organic line drawing. Soft natural daylight from a window behind the curtains on the left, 5000K, low contrast, soft diffused shadows falling slightly right and behind each figure, no hard light, no colour cast. Clean, bright, realistic smartphone-creator look, true-to-life skin texture, no beauty filter. No text, no captions, no logos, no watermark.
 ```
 
-### [CHARACTER LOCK] (동일 인물 2명)
+### [CHARACTER LOCK] (동일 인물 2명 · 모델 이미지 기준)
+> 레퍼런스 이미지 칸에 `model_reference.webp`(제공 모델)를 **얼굴·헤어·체형 기준으로만** 넣으세요.
+> 모델 이미지 속 옷(블랙 가디건+셔츠+미니스커트 / 캐미+와이드 데님)과 배경(베이지 석재 벽, 대리석 바닥)은 **따르지 않도록** 아래 문장에 명시했습니다.
+
 ```
-The same woman appears twice side by side (identical twin composite): early 30s, slim build, about 165 cm, dark-brown sleek chin-to-shoulder-length blunt bob with a deep side part, defined brows, matte red lips, light olive skin, natural nails with nude polish. LEFT figure centred at 25% frame width, RIGHT figure centred at 75% frame width; both standing on the same floor line (feet at 88% frame height, top of head at 33% frame height), same scale, about 1.2 m apart, facing camera. Faces, hair and body stay identical between the two figures and consistent in every frame.
+Use the attached model reference image ONLY for the woman's identity: face, hair, skin tone and body proportions. Do NOT copy the clothing, shoes or background from the reference image; clothing comes from the outfit description and the room from the scene description.
+The same woman appears twice side by side (identical twin composite), exactly matching the reference: East Asian woman in her mid-20s, tall and slender with long legs and narrow shoulders, about 168 cm; fair, clear porcelain skin with a soft natural glow; long dark-brown hair falling past the chest in soft loose waves with a centre part and face-framing front strands; soft natural straight brows, gentle almond eyes, small nose, soft rosy-pink lips, calm soft smile; minimal natural makeup; small silver hoop earrings and a delicate thin gold pendant necklace; natural short nails.
+LEFT figure centred at 25% frame width, RIGHT figure centred at 75% frame width; both standing on the same floor line (feet at 88% frame height, top of head at 30% frame height), same scale, about 1.2 m apart, facing camera. Faces, hair length and wave pattern, and body stay identical between the two figures and consistent in every frame; long hair moves with gravity and settles over the shoulders.
 ```
 
 ### [OUTFIT A — WEARING] (왼쪽 전체 시간 / 오른쪽 0초)
@@ -147,7 +152,7 @@ camera movement, zoom, cut to close-up, extra people, merged figures, twins with
 
 ## 3. 키프레임 이미지 프롬프트 (7장 + 아이템 시트)
 
-각 프롬프트 = `[SCENE LOCK] + [CHARACTER LOCK] + 아래 내용`
+각 프롬프트 = `[SCENE LOCK] + [CHARACTER LOCK] + 아래 내용` (+ 레퍼런스 이미지: `model_reference.webp`)
 K2부터는 K1을 입력 이미지로 넣고 앞에 이 문장을 붙이세요:
 `Keep the background, lighting, camera framing, the LEFT figure's outfit and both faces exactly as in the input image. Change only what is described below.`
 
@@ -173,7 +178,7 @@ LEFT figure: Outfit A unchanged, standing neutral, hands down beside the bag, su
 
 ### K4 — 6.5s 스커트 트임
 ```
-LEFT figure: Outfit A unchanged, head tilted down looking at her bag, hair falling forward like a curtain over one lens of her sunglasses, both hands touching the bag. RIGHT figure: same baby tee, barefoot, both hands on her hips with elbows out, chin up, confident expression. The skirt waistband is now folded over once (a visible 4 cm fold band at the natural waist) and the skirt has been rotated so the slit sits exactly at centre-front, opening from hem to mid-thigh, a narrow vertical gap showing a sliver of both knees. Tee still tucked, fabric smooth.
+LEFT figure: Outfit A unchanged, head tilted down looking at her bag, long wavy hair falling forward over one shoulder and partly across her sunglasses, both hands touching the bag. RIGHT figure: same baby tee, barefoot, both hands on her hips with elbows out, chin up, confident expression. The skirt waistband is now folded over once (a visible 4 cm fold band at the natural waist) and the skirt has been rotated so the slit sits exactly at centre-front, opening from hem to mid-thigh, a narrow vertical gap showing a sliver of both knees. Tee still tucked, fabric smooth.
 ```
 
 ### K5 — 8.5s 크롭 가디건
@@ -219,7 +224,7 @@ Timeline (the LEFT figure keeps Outfit A for the entire video and only makes sma
 
 ### 4-B. 키프레임 연결 클립 프롬프트 (추천 방식, 6클립)
 툴 설정: 시작 프레임 = 앞 키프레임, 끝 프레임 = 뒤 키프레임, 5초 생성 → 편집 시 표시 배속으로 줄이기.
-각 프롬프트 앞에 `[SCENE LOCK] + [CHARACTER LOCK] + [PHYSICS LOCK]`을 붙이고, 다음 문장을 공통으로 넣으세요:
+각 프롬프트 앞에 `[SCENE LOCK] + [CHARACTER LOCK] + [PHYSICS LOCK]`을 붙이고, 레퍼런스/Elements 칸에 `model_reference.webp`를 함께 넣고, 다음 문장을 공통으로 넣으세요:
 `Locked-off camera. The LEFT figure keeps Outfit A unchanged and only makes small idle movements. Only the RIGHT figure changes clothes.`
 
 **C1: K1 → K2 (원본 0–2.5s, 5초 생성 → 2배속)**
