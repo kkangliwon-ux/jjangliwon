@@ -23,7 +23,9 @@ Whenever the user asks for "analyze this video", "keyframes", "image prompts" or
 
 ## 3. Video prompts
 - Reference mode: name images only as `@image1`, `@image2` (and `@image3` when needed). State "@image1 is the exact opening frame, @image2 the exact closing frame".
-- By default, **chain them into a continuous reel: KF1→KF2, KF2→KF3, … KFn→KFn+1**. Fill jump-cut sections with a bridging action in which her hand brings the item in from **outside the right edge of the frame (camera-right)**. Nothing materializes.
+- By default, **chain them into a continuous reel: KF1→KF2, KF2→KF3, … KFn→KFn+1** (Wan reference mode, the same approach as the previous reel, `wearing_vs_styling/PROMPTS.md` on branch `claude/blissful-volta-fco2gt`).
+- **Never use 5 seconds for every clip.** Set each clip's length to the matching section of the original (2–4 seconds, minimum 2), and write `Duration N seconds` into the prompt. Per-section timestamps start at 0. No speed change should be needed. Tell the user to turn prompt enhancement off.
+- Handle jump-cut sections (props appearing, clothes changing instantly) as **"one crisp 2–3 frame snap cut on the RIGHT panel only, with slight motion blur; wall, light and LEFT panel continue uninterrupted"**. Write the state right after the cut in detail.
 - Clips that use only one image get only `@image1`.
 - Write the timeline in seconds (or %), with each hand's movement path, direction, distance in cm and the fabric reaction. Locked tripod camera, no cuts, left (wearing) panel completely still apart from breathing and blinking.
 - At most 3,000 characters each. Include an AVOID line (morphing, objects appearing, cuts, extra fingers, face change, left panel moving, skirt length change, etc.).
