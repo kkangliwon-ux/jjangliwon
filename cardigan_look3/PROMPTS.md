@@ -184,9 +184,10 @@ AVOID: text, divider line, any change to the left woman, cardigan worn backwards
 - KF4(스카프 매는 중)는 빼고, 영상에서 뒤돌기 → 스냅 컷으로 리본 완성(KF5)으로 넘어감 (원본도 이 구간이 점프컷).
 - KF5 단독: `@image1` = `kf5_base.png` (원본 14.9초, 글자 지우고 9:16로 확장), `@image2` = 모델 레퍼런스
 
-### KF5 단독 (1인, 편집) (1,943자)
+### KF5 단독 (1인, 편집) (2,117자)
+이미지: `@image1` = `kf5_base.png`, `@image2` = `identity_left_model.png` (합성할 왼쪽 모델을 잘라낸 것)
 ```
-Edit @image1, a full-body back view of a woman, into a photoreal vertical 9:16 fashion still, 2k. @image2 = identity reference: use the woman from @image2 for hair and body only; ignore her outfit, jewellery, background and any text.
+Edit @image1, a full-body back view of a woman, into a photoreal vertical 9:16 fashion still, 2k. @image2 = identity reference (the same woman as the left panel of the reel): match her hair colour, hair texture, skin tone and body exactly; ignore her outfit, jewellery, background and any text.
 
 KEEP EXACTLY FROM @image1: her pose, position, scale and camera angle; the cardigan's shape: one button at the nape, the deep teardrop open-back keyhole from the nape to mid-back, the knit gathered at the keyhole tip, the polka-dot scarf looped there and tied in a small bow with two tails hanging straight down; the cropped cardigan hem just above the belt; the belt across the back.
 
@@ -196,10 +197,12 @@ CHANGE:
 - Belt: slim black leather.
 - Skirt: replace the mini skirt with a light-grey (#BFC1C6) satin bias-cut maxi skirt from the waist to 6cm above the floor, fluid, cool silvery sheen, hanging straight.
 - Complete the full body down to the floor: silver (#C9CBCF) metallic ballet flats, toes hidden under the hem at the back; no boots, no tights.
-- Hair: as in @image2, swept forward over her left shoulder so the whole back is clear.
+- Hair: long dark-brown hair with soft loose waves and a centre part, exactly like the woman in @image2; swept forward over her left shoulder so the whole back is clear. Tiny pearl stud earrings only.
 - Remove the hoop earrings, sunglasses and bag. Arms relaxed at her sides, both hands empty.
 - Background: seamless clean white matte wall (#EDEDEB); smooth light-grey (#C9C9C7) microcement floor; one straight wall-floor line at y=80%; no outlets, no rug. Extend the scene so it fills the whole frame naturally: head top at y=13%, soles at y=92%, figure centred.
 - Soft even frontal daylight, 5500K, soft contact shadows under the feet.
 
 AVOID: text, frame or border, rug, outlets, bag, boots, mini skirt, cable or chunky knit, brown colour, cardigan worn backwards, row of buttons down the back, scarf around the neck, face visible, extra fingers.
 ```
+
+합성: `keyframes/KF5_composite.png` (왼쪽 = KF3 2차 결과의 왼쪽 절반, 오른쪽 = KF5 단독 결과를 크기·위치·벽 톤 맞춰 합성)
