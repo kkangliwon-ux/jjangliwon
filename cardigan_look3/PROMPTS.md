@@ -208,6 +208,29 @@ AVOID: text, frame or border, rug, outlets, bag, boots, mini skirt, cable or chu
 합성: `keyframes/KF5_composite.png` (왼쪽 = KF3 2차 결과의 왼쪽 절반, 오른쪽 = KF5 단독 결과를 크기·위치·벽 톤 맞춰 합성)
 
 
+### KF5.5 단독 — 옆모습 (1인, 편집) (2,425자)
+KF5(뒷모습) → KF5.5(옆모습, 스냅으로 선글라스·후프·가방 등장) → KF6(정면). 이미지: `@image1` = `kf55_base.png` (원본 13.6초, 얼굴 흐림·글자 제거, 9:16 확장), `@image2` = `identity_left_model.png`
+```
+Edit @image1, a full-body side view of a woman, into a photoreal vertical 9:16 fashion still, 2k. @image2 = identity reference (the same woman as the left panel of the reel): use her face, hair colour, hair texture, skin tone and body exactly; ignore her outfit, jewellery, background and any text.
+
+KEEP EXACTLY FROM @image1: her pose, position, scale and camera angle: body in profile facing the right edge of the frame, turned slightly further so part of her back shows, head turned over her right shoulder to look into the lens; the cardigan's halter shape: one button at the nape, the open-back keyhole visible on her back, the polka-dot scarf bow at the centre back with tails hanging down; cropped cardigan hem just above the belt; her right arm hanging straight, the hand holding the bag strap.
+
+CHANGE:
+- Face: the woman from @image2, chin slightly down, calm look into the lens.
+- Cardigan colour and weight: baby pink (#E8BDC7), thin smooth fine knit, 2mm, no cables, no texture, same shape and fit.
+- Tube top: white (#F6F5F3) strapless, its edge just visible at the side.
+- Belt: slim black leather.
+- Skirt: replace the mini skirt with a light-grey (#BFC1C6) satin bias-cut maxi skirt from the waist to 6cm above the floor, fluid, cool silvery sheen, hanging straight.
+- Complete the full body down to the floor: silver (#C9CBCF) metallic ballet flats; no boots, no tights.
+- Bag: replace with a white (#F3F3F1) smooth leather half-moon mini bag, 24x13cm; her right hand holds its thin strap, the bag hanging beside her right knee.
+- Accessories: black glossy cat-eye sunglasses pushed up on top of her head; thin silver 5cm hoop earrings. No necklace.
+- Hair: long dark-brown with soft loose waves and a centre part, as in @image2, swept forward over her left shoulder so the back and bow stay visible.
+- Background: seamless clean white matte wall (#EDEDEB); smooth light-grey (#C9C9C7) microcement floor; one straight wall-floor line at y=80%; no outlets, no rug. Extend the scene to fill the whole frame naturally: head top at y=13%, soles at y=92%, figure centred.
+- Soft even frontal daylight, 5500K, soft contact shadows under the feet.
+
+AVOID: text, frame or border, blurred face, rug, outlets, black bag, bag on the floor, boots, mini skirt, cable or chunky knit, brown clothing, cardigan worn backwards, buttons down the back, hair covering the back, necklace, sunglasses over the eyes, extra fingers.
+```
+
 ### KF6 단독 — 정면 최종 포즈 (1인, 편집) (2,339자)
 KF6을 어깨 너머 뒷모습에서 **정면**으로 변경. 이미지: `@image1` = `kf6_base.png` (원본 14.5초 정면, 얼굴 흐림·글자 제거, 9:16 확장), `@image2` = `identity_left_model.png`
 ```
