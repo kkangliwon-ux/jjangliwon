@@ -116,7 +116,7 @@ PHYSICS: the cardigan is one 52cm garment: lifting its corners raises its hem by
 AVOID: text, divider line, any change to the left woman, separate fabric strip or scarf in her hands, hood, crew neckline still closed, cardigan hem covering the belt, tank top, straps, necklace, extra fingers, face change.
 ```
 
-### KF4 — 뒤돌아 스카프 끼우기 (2,987자)
+### KF4 — 뒤돌아 스카프 끼우기 (2,833자)
 이미지: `@image1` = 직전 키프레임 결과, `@image2` = 모델 레퍼런스, `@image3` = `kf4_pose_ref.png` (원본 12.1초 등 클로즈업, 글자 잘라냄)
 ```
 Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. @image3 = POSE REFERENCE for the right woman only: copy the open back, keyhole, scarf loop and hand positions from @image3; ignore its colours, skirt, accessories, room and person. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
@@ -128,12 +128,12 @@ LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, sole
 RIGHT PANEL - STYLING: her BACK to the camera, centred at x=75%, same scale and floor line, head facing the wall, hair swept forward over her left shoulder so the whole back is clear.
 - Cardigan worn the normal way: its seven buttons stay on her FRONT. Only the top front corners now wrap behind her neck and fasten with ONE white button at the nape (y=27%); no other buttons on her back.
 - Open back as in @image3: a deep teardrop keyhole from the nape (y=28%) down to a point at mid-back (y=39.5%), 14cm wide at its widest (y=33%), edged by the fine ribbed band; inside it bare upper back and, at the tip, the straight top edge of the white tube top.
-- Scarf, as in @image3: a skinny white (#F4F3F6) silk-twill scarf with small black (#1E1E26) polka dots (7mm, 2.5cm apart), 8cm wide, 140cm long. Its middle is looped once around the knit gathered at the keyhole tip (y=39.5%), making a short vertical band; both halves come down from the loop. Her hands are at the small of her back (y=43%), 8cm either side of the spine, each holding one half just below the loop and starting the knot; the long ends hang straight down over the skirt to y=60%. Elbows bent out, inside the right panel.
+- Scarf, as in @image3: a skinny white (#F4F3F6) silk-twill scarf with small black (#1E1E26) polka dots (7mm, 2.5cm apart), 8cm wide. Its middle is looped once around the knit gathered at the keyhole tip (y=39.5%); both halves come down from it. Her hands are at the small of her back (y=43%), 8cm either side of the spine, each holding one half below the loop, starting the knot; the long ends hang straight down to y=60%. Elbows inside the right panel.
 - Cardigan back hem at y=44%, just above the belt; black belt (y=45.5%) across the back; light-grey satin maxi skirt falling straight to y=89%; silver ballet flats.
 
-PHYSICS: the silk is light and drapes; the ends hang vertically under gravity; the knit gathers toward the loop; skirt and belt never move; feet flat on the floor.
+PHYSICS: light silk ends hang vertically; the knit gathers toward the loop; skirt and belt never move.
 
-AVOID: text, divider line, any change to the left woman, cardigan worn backwards, row of buttons down the back, small round keyhole, scarf stretched sideways, scarf around her neck, bow already finished, hair covering the back, face visible, extra fingers.
+AVOID: text, divider line, any change to the left woman, cardigan worn backwards, row of buttons down the back, small round keyhole, scarf stretched sideways, scarf around her neck, bow finished, hair over the back, face visible, extra fingers.
 ```
 
 ### KF5 — 리본 완성 (2,883자)
