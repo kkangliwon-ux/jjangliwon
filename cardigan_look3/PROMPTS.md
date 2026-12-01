@@ -206,3 +206,27 @@ AVOID: text, frame or border, rug, outlets, bag, boots, mini skirt, cable or chu
 ```
 
 합성: `keyframes/KF5_composite.png` (왼쪽 = KF3 2차 결과의 왼쪽 절반, 오른쪽 = KF5 단독 결과를 크기·위치·벽 톤 맞춰 합성)
+
+
+### KF6 단독 — 정면 최종 포즈 (1인, 편집) (2,339자)
+KF6을 어깨 너머 뒷모습에서 **정면**으로 변경. 이미지: `@image1` = `kf6_base.png` (원본 14.5초 정면, 얼굴 흐림·글자 제거, 9:16 확장), `@image2` = `identity_left_model.png`
+```
+Edit @image1, a full-body front view of a woman, into a photoreal vertical 9:16 fashion still, 2k. @image2 = identity reference (the same woman as the left panel of the reel): use her face, hair colour, hair texture, skin tone and body exactly; ignore her outfit, jewellery, background and any text.
+
+KEEP EXACTLY FROM @image1: her pose, position, scale and camera angle, facing the camera; the cardigan's halter shape: neckline wrapped behind the neck, deep V front with open buttons along its edges, only the lowest two buttons fastened, cropped hem just above the belt with a thin sliver of skin; the tube top inside the V; her right hand holding the bag strap at chest height on her left shoulder.
+
+CHANGE:
+- Face: the woman from @image2, calm soft smile, eyes to camera.
+- Cardigan colour and weight: baby pink (#E8BDC7), thin smooth fine knit, 2mm, no cables, no texture, same shape and fit; white (#F2EEF0) buttons.
+- Tube top inside the V: white (#F6F5F3) strapless, straight top edge across the upper bust.
+- Belt: slim black leather, small silver buckle.
+- Skirt: replace the mini skirt with a light-grey (#BFC1C6) satin bias-cut maxi skirt from the waist to 6cm above the floor, fluid, cool silvery sheen, hanging straight.
+- Complete the full body down to the floor: silver (#C9CBCF) metallic ballet flats, toes peeking out under the hem; no boots, no tights.
+- Bag: replace with a white (#F3F3F1) smooth leather half-moon mini bag, 24x13cm, on a thin strap over her left shoulder, hanging at her left hip.
+- Accessories: black glossy cat-eye sunglasses pushed up on top of her head; thin silver 5cm hoop earrings. No necklace.
+- Hair: long dark-brown with soft loose waves and a centre part, as in @image2, falling behind her shoulders so the V neckline stays visible.
+- Background: seamless clean white matte wall (#EDEDEB); smooth light-grey (#C9C9C7) microcement floor; one straight wall-floor line at y=80%; no outlets, no rug. Extend the scene to fill the whole frame naturally: head top at y=13%, soles at y=92%, figure centred.
+- Soft even frontal daylight, 5500K, soft contact shadows under the feet.
+
+AVOID: text, frame or border, blurred face, rug, outlets, black bag, boots, mini skirt, cable or chunky knit, brown clothing, crew neckline, cardigan fully buttoned, necklace, sunglasses over the eyes, extra fingers.
+```
