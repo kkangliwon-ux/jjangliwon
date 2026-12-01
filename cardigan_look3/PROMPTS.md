@@ -174,3 +174,32 @@ PHYSICS: the bag's weight pulls its strap straight down; the scarf tails hang ve
 
 AVOID: text, divider line, any change to the left woman, cardigan worn backwards, buttons down the back, sunglasses over the eyes, bag worn crossbody, black bag, bow at the front, hair covering the back, pearl studs, extra fingers, face change.
 ```
+
+
+## 5. 수정 방식: 뒷모습은 오른쪽 모델만 따로 생성 → 합성
+
+분할 화면 프롬프트(@image1 = 직전 키프레임)로는 AI가 직전 이미지를 그대로 따라가서, @image3 레퍼런스를 넣어도 뒤태 구조(뒷목 단추, 물방울 키홀, 스카프 고리)가 안 나옴.
+→ **원본 사진 자체를 편집 바탕(@image1)으로 넣고 색·스커트·배경만 바꾼 1인 이미지**를 만든 뒤, 왼쪽 절반(KF1)과 합성.
+
+- KF4(스카프 매는 중)는 빼고, 영상에서 뒤돌기 → 스냅 컷으로 리본 완성(KF5)으로 넘어감 (원본도 이 구간이 점프컷).
+- KF5 단독: `@image1` = `kf5_base.png` (원본 14.9초, 글자 지우고 9:16로 확장), `@image2` = 모델 레퍼런스
+
+### KF5 단독 (1인, 편집) (1,943자)
+```
+Edit @image1, a full-body back view of a woman, into a photoreal vertical 9:16 fashion still, 2k. @image2 = identity reference: use the woman from @image2 for hair and body only; ignore her outfit, jewellery, background and any text.
+
+KEEP EXACTLY FROM @image1: her pose, position, scale and camera angle; the cardigan's shape: one button at the nape, the deep teardrop open-back keyhole from the nape to mid-back, the knit gathered at the keyhole tip, the polka-dot scarf looped there and tied in a small bow with two tails hanging straight down; the cropped cardigan hem just above the belt; the belt across the back.
+
+CHANGE:
+- Cardigan colour and weight: baby pink (#E8BDC7), thin smooth fine knit, 2mm, no cables, no texture, same shape and fit.
+- Inside the keyhole: bare upper back; at the tip, the straight top edge of a white (#F6F5F3) strapless tube top.
+- Belt: slim black leather.
+- Skirt: replace the mini skirt with a light-grey (#BFC1C6) satin bias-cut maxi skirt from the waist to 6cm above the floor, fluid, cool silvery sheen, hanging straight.
+- Complete the full body down to the floor: silver (#C9CBCF) metallic ballet flats, toes hidden under the hem at the back; no boots, no tights.
+- Hair: as in @image2, swept forward over her left shoulder so the whole back is clear.
+- Remove the hoop earrings, sunglasses and bag. Arms relaxed at her sides, both hands empty.
+- Background: seamless clean white matte wall (#EDEDEB); smooth light-grey (#C9C9C7) microcement floor; one straight wall-floor line at y=80%; no outlets, no rug. Extend the scene so it fills the whole frame naturally: head top at y=13%, soles at y=92%, figure centred.
+- Soft even frontal daylight, 5500K, soft contact shadows under the feet.
+
+AVOID: text, frame or border, rug, outlets, bag, boots, mini skirt, cable or chunky knit, brown colour, cardigan worn backwards, row of buttons down the back, scarf around the neck, face visible, extra fingers.
+```
