@@ -202,7 +202,7 @@ CHANGE:
 - Background: seamless clean white matte wall (#EDEDEB); smooth light-grey (#C9C9C7) microcement floor; one straight wall-floor line at y=80%; no outlets, no rug. Extend the scene so it fills the whole frame naturally: head top at y=13%, soles at y=92%, figure centred.
 - Soft even frontal daylight, 5500K, soft contact shadows under the feet.
 
-AVOID: text, frame or border, rug, outlets, bag, boots, mini skirt, cable or chunky knit, brown colour, cardigan worn backwards, row of buttons down the back, scarf around the neck, face visible, extra fingers.
+AVOID: text, frame or border, rug, outlets, bag, boots, mini skirt, cable or chunky knit, brown clothing, cardigan worn backwards, row of buttons down the back, scarf around the neck, face visible, extra fingers.
 ```
 
 합성: `keyframes/KF5_composite.png` (왼쪽 = KF3 2차 결과의 왼쪽 절반, 오른쪽 = KF5 단독 결과를 크기·위치·벽 톤 맞춰 합성)
