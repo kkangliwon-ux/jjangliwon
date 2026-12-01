@@ -231,25 +231,29 @@ CHANGE:
 AVOID: text, frame or border, blurred face, rug, outlets, black bag, bag on the floor, boots, mini skirt, cable or chunky knit, brown clothing, cardigan worn backwards, buttons down the back, hair covering the back, necklace, sunglasses over the eyes, extra fingers.
 ```
 
-### KF6 단독 — 정면 최종 포즈 (1인, 편집) (2,339자)
-KF6을 어깨 너머 뒷모습에서 **정면**으로 변경. 이미지: `@image1` = `kf6_base.png` (원본 14.5초 정면, 얼굴 흐림·글자 제거, 9:16 확장), `@image2` = `identity_left_model.png`
+### KF6 단독 — 정면 최종 포즈 (1인, 편집) (2,498자)
+이미지: `@image1` = `kf6_base.png` (원본 14.5초 정면), `@image2` = `identity_face.png` (**얼굴·머리만** — 몸까지 나온 사진을 넣으면 그 옷을 따라 입음)
+단추 고정(원본 측정 → 바탕 사진 좌표): 앞에서 보이는 단추 6개 = 열림 4개(V 왼쪽 가장자리 26.5/29.5/32.5/36%) + 잠김 2개(가운데 39.5/42.5%), 맨 위 1개는 뒷목에 잠김
 ```
-Edit @image1, a full-body front view of a woman, into a photoreal vertical 9:16 fashion still, 2k. @image2 = identity reference (the same woman as the left panel of the reel): use her face, hair colour, hair texture, skin tone and body exactly; ignore her outfit, jewellery, background and any text.
+Edit @image1, a full-body front view of a woman, into a photoreal vertical 9:16 fashion still, 2k. @image2 = FACE AND HAIR ONLY: use her face, hair colour and hair texture; take nothing else from @image2. Outfit, pose and garment construction come ONLY from @image1. y = % of frame height from the top.
 
-KEEP EXACTLY FROM @image1: her pose, position, scale and camera angle, facing the camera; the cardigan's halter shape: neckline wrapped behind the neck, deep V front with open buttons along its edges, only the lowest two buttons fastened, cropped hem just above the belt with a thin sliver of skin; the tube top inside the V; her right hand holding the bag strap at chest height on her left shoulder.
+GARMENT LOCK - copy the cardigan from @image1 exactly, change only its colour:
+- It is worn as a HALTER: its two front edges rise from the centre up to both sides of the neck and wrap behind the neck, where the top button is fastened (hidden at the nape). Shoulders and arms stay fully covered by the knit. Bare neck, no straps of any kind.
+- Deep V front with its point at y=38%.
+- Buttons visible from the front: exactly SIX. Four OPEN buttons on the camera-left edge of the V at y=26.5%, 29.5%, 32.5% and 36%. Two FASTENED buttons at the centre at y=39.5% and y=42.5%. No other buttons.
+- Cropped hem at y=44.5%, slightly lifted at the centre; a thin sliver of bare skin between hem and belt.
+- Inside the V: a white (#F6F5F3) strapless tube top, straight top edge at y=33.5%.
+- Her right hand holds the bag strap at chest height on her left shoulder, as in @image1.
 
 CHANGE:
-- Face: the woman from @image2, calm soft smile, eyes to camera.
-- Cardigan colour and weight: baby pink (#E8BDC7), thin smooth fine knit, 2mm, no cables, no texture, same shape and fit; white (#F2EEF0) buttons.
-- Tube top inside the V: white (#F6F5F3) strapless, straight top edge across the upper bust.
-- Belt: slim black leather, small silver buckle.
-- Skirt: replace the mini skirt with a light-grey (#BFC1C6) satin bias-cut maxi skirt from the waist to 6cm above the floor, fluid, cool silvery sheen, hanging straight.
-- Complete the full body down to the floor: silver (#C9CBCF) metallic ballet flats, toes peeking out under the hem; no boots, no tights.
-- Bag: replace with a white (#F3F3F1) smooth leather half-moon mini bag, 24x13cm, on a thin strap over her left shoulder, hanging at her left hip.
-- Accessories: black glossy cat-eye sunglasses pushed up on top of her head; thin silver 5cm hoop earrings. No necklace.
-- Hair: long dark-brown with soft loose waves and a centre part, as in @image2, falling behind her shoulders so the V neckline stays visible.
-- Background: seamless clean white matte wall (#EDEDEB); smooth light-grey (#C9C9C7) microcement floor; one straight wall-floor line at y=80%; no outlets, no rug. Extend the scene to fill the whole frame naturally: head top at y=13%, soles at y=92%, figure centred.
-- Soft even frontal daylight, 5500K, soft contact shadows under the feet.
+- Cardigan: baby pink (#E8BDC7), thin smooth fine knit, 2mm, no cables; white (#F2EEF0) buttons.
+- Belt at y=46.5%: slim black leather, small silver buckle.
+- Skirt: replace the mini skirt with a light-grey (#BFC1C6) satin bias-cut maxi skirt from the belt to 6cm above the floor, fluid, silvery sheen.
+- Complete the body to the floor: silver (#C9CBCF) metallic ballet flats, toes peeking out; no boots, no tights.
+- Bag: white (#F3F3F1) smooth leather half-moon mini bag, 24x13cm, thin strap over her left shoulder, bag at her left hip.
+- Black glossy cat-eye sunglasses pushed up on top of her head; thin silver 5cm hoops. No necklace.
+- Hair: long dark-brown soft waves, centre part, falling behind her shoulders so the V stays visible.
+- Background: seamless white matte wall (#EDEDEB), smooth light-grey (#C9C9C7) microcement floor, wall-floor line at y=80%, no outlets, no rug. Fill the whole frame: head top y=13%, soles y=92%, figure centred. Soft even frontal daylight 5500K.
 
-AVOID: text, frame or border, blurred face, rug, outlets, black bag, boots, mini skirt, cable or chunky knit, brown clothing, crew neckline, cardigan fully buttoned, necklace, sunglasses over the eyes, extra fingers.
+AVOID: text, border, blurred face, normal open cardigan, crew neckline, halter strap or straps on the top, tank top, more or fewer than six visible buttons, buttons fastened above y=39%, cardigan covering the belt, rug, black bag, boots, mini skirt, cable knit, brown clothing, necklace, sunglasses over the eyes, extra fingers.
 ```
