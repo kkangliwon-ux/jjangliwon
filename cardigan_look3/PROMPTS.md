@@ -14,24 +14,25 @@
 
 가디건 구조(원본 측정): 케이블 니트 크루넥, 길이 52cm, 흰색 4구멍 단추 **7개**. LOOK 3에서 단추 2개를 잠근 뒤 목선을 들어 올리면 가디건 전체가 약 16cm 올라가 크롭 기장이 되고, 등에 폭 14cm 물방울 키홀이 생김.
 
-## 2. 이번 컬러 (원본에서 변경)
+## 2. 이번 컬러·배경 (원본에서 변경)
 
-지난 릴스들이 브라운·아이보리 톤이라 겹치지 않게 바꿨습니다.
+지난 릴스들이 브라운·아이보리 톤이라 겹치지 않게 바꿨습니다. 시안: `palette_board.png` (3번 + 배경 A 선택)
 
 | 항목 | 원본 | 이번 |
 |---|---|---|
-| 가디건 | 옥스블러드 브라운 | **체리 레드 #9E1B23** (흰 단추 그대로) |
-| 기본 이너 | 흰 탱크 | 흰 탱크 #ECEAEE (그대로) |
+| 가디건 | 옥스블러드 브라운 케이블 니트 | **베이비핑크 #E8BDC7, 얇은 민무늬 하이게이지 니트**(케이블 없음, 슬림핏, 엉덩이 길이 52cm), 흰 단추 7개 |
+| 기본 이너 | 흰 탱크 | 퓨어 화이트 탱크 #F7F7F5 |
 | LOOK 3 이너 | 블랙 튜브탑 | **화이트 튜브탑 #F6F5F3** |
-| 스커트 | 아이보리 크로커 미니 | **블랙 새틴 바이어스 롱스커트 #121013** (배꼽~바닥 위 14cm, 88cm) |
-| 벨트 | 다크 초콜릿 | **블랙 2.5cm, 실버 버클** |
-| 신발 | 블랙 니하이 부츠 | **블랙 포인티드 앵클부츠** (굽 5cm, 스커트가 발목을 덮음) |
-| 가방 | 블랙 반달백 | **실버 메탈릭 반달 미니백** 24×13cm |
+| 스커트 | 아이보리 크로커 미니 | **라이트그레이 새틴 바이어스 롱스커트 #BFC1C6** (배꼽~바닥 위 6cm, 94cm) |
+| 벨트 | 다크 초콜릿 | 블랙 2.5cm, 실버 버클 |
+| 신발 | 블랙 니하이 부츠 | **실버 발레 플랫 #C9CBCF** (앞코만 보임) |
+| 가방 | 블랙 반달백 | **화이트 반달 미니백 #F3F3F1** 24×13cm |
 | 스카프·선글라스·후프 | 흰 바탕 검정 도트 / 블랙 / 실버 | 그대로 |
-| 스타킹 | 모카 시스루 | 롱스커트라 안 보여서 뺌 |
+| 배경 | 회색 벽 + 흑백 줄무늬 러그 | **화이트 벽 #EDEDEB + 라이트그레이 마이크로시멘트 바닥 #C9C9C7** |
 
-분할 화면 기준 위치 (y = 위에서부터 %): 머리 끝 13% · 벨트 45.5% · 스커트 밑단 85.5% · 부츠 바닥 92% · 벽-바닥 경계 80%
+분할 화면 기준 위치 (y = 위에서부터 %): 머리 끝 13% · 벨트 45.5% · 스커트 밑단 89% · 발바닥 92% · 벽-바닥 경계 80%
 
+- 1차 KF1(체리 레드)에서 가디건이 두꺼운 청키 니트에 허리 길이로 나와서, 얇은 민무늬 니트 + 엉덩이 길이로 고쳤고 AVOID에 chunky·cable knit, cropped cardigan을 넣었습니다.
 - 원본 기본착장의 진주 목걸이는 규칙대로 뺐습니다.
 
 ## 3. 키프레임 (6장)
@@ -43,7 +44,7 @@
 | KF3 | 맨 위 양쪽 모서리를 귀 높이로 들어 목 뒤로 넘기는 중 | 10.9s |
 | KF4 | 뒤돌아 섬, 키홀 끝에 스카프 끼우고 양 끝 당기는 중 | 12.1s |
 | KF5 | 리본 완성, 팔 내림 | 12.7s |
-| KF6 | 스냅: 선글라스·후프·실버 미니백, 어깨 너머로 돌아봄 | 13.6s |
+| KF6 | 스냅: 선글라스·후프·화이트 미니백, 어깨 너머로 돌아봄 | 13.6s |
 
 **넣는 이미지**
 - KF1: `@image1` = 모델 레퍼런스 (한 사람만, 글자 없이 자른 것)
@@ -59,111 +60,111 @@
 
 ## 4. 키프레임 프롬프트 (Seedream 5.5, 9:16, 2k)
 
-### KF1 — 0.0s 기본착장 (마스터) (2,611자)
+### KF1 — 0.0s 기본착장 (마스터) (2,662자)
 ```
-Photoreal vertical 9:16 split-screen fashion still, 2k. Locked tripod at hip height, level and frontal, deep focus, full bodies from head to boot soles, nothing cropped. Two equal side-by-side panels, no divider line: the same woman twice, same room, same light. @image1 = identity reference: use the woman from @image1 for face and body only; ignore her outfit, jewellery, background and any text. Hair loose as in @image1. y = % of frame height from the top, x = % of frame width.
+Photoreal vertical 9:16 split-screen fashion still, 2k. Locked tripod at hip height, level and frontal, deep focus, full bodies from head to toe, nothing cropped. Two equal side-by-side panels, no divider line: the same woman twice, same room, same light. @image1 = identity reference: use the woman from @image1 for face and body only; ignore her outfit, jewellery, background and any text. Hair loose as in @image1. y = % of frame height from the top, x = % of frame width.
 
-ROOM: seamless pale cool-grey matte wall (#D3CED0), slightly darker toward the lower corners; no baseboard, outlets, art or furniture. The wall meets the floor in one straight horizontal line at y=80%. Floor: low shaggy rug with irregular horizontal black (#141214) and off-white (#E4E0E0) brushstroke streaks. Soft even frontal daylight, 5200K, low contrast, only soft contact shadows under the boots. Top 10% of the frame is plain wall.
+ROOM: seamless clean white matte wall (#EDEDEB); no baseboard, outlets, art or furniture. The wall meets the floor in one straight horizontal line at y=80%. Floor: smooth seamless light-grey (#C9C9C7) matte microcement with a faint cloudy texture. Soft even frontal daylight, 5500K, low contrast, only soft contact shadows under the feet. Top 10% of the frame is plain wall.
 
-OUTFIT (both women, identical), inner to outer, top to bottom: off-white (#ECEAEE) fine-rib cotton scoop-neck tank, tucked in. Over it a cherry-red (#9E1B23) fine cable-knit crew-neck cardigan, fitted, 52cm long, long sleeves ending at the wrist bone, 2cm ribbed neckband, cuffs and hem, seven 1.5cm white (#F2EEF0) four-hole buttons down the centre front; worn fully UNBUTTONED, the two fronts hanging straight down 10cm apart, hem at the upper hip (y=51.5%). A 2.5cm black (#111013) smooth leather belt, small square silver buckle centred, at the navel (y=45.5%). Black (#121013) heavy satin bias-cut maxi skirt, 88cm long, from the navel to 14cm above the floor (hem y=85.5%), fluid, soft liquid sheen. Black (#0E0A0C) pointed-toe leather ankle boots, 5cm slim block heel; the skirt hem covers the boot shafts, only the pointed toes and heels show. Tiny pearl stud earrings.
+OUTFIT (both women, identical), inner to outer, top to bottom: pure white (#F7F7F5) fine-rib cotton scoop-neck tank, tucked in. Over it a baby-pink (#E8BDC7) THIN lightweight crew-neck cardigan: plain smooth 16-gauge fine knit, no cables, no texture, 2mm thin, soft matte surface, slim fitted body, slim sleeves close to the arm ending at the wrist bone, 1.5cm fine ribbed neckband, cuffs and hem, seven 1.3cm white (#F2EEF0) four-hole buttons down the centre front; 52cm long, hip length: hem at the upper hip 12cm below the belt (y=51.5%); worn fully UNBUTTONED, fronts hanging straight down 10cm apart. A 2.5cm black (#111013) leather belt, small square silver buckle, at the navel (y=45.5%). Light-grey (#BFC1C6) heavy satin bias-cut maxi skirt, 94cm long, from the navel to 6cm above the floor (hem y=89%), fluid, cool silvery sheen. Silver (#C9CBCF) metallic leather ballet flats, only the toes peek out below the hem. Tiny pearl stud earrings.
 
-LEFT PANEL - WEARING: centred at x=25%, head top y=13%, boot soles y=92%. She stands square to camera, weight even, arms relaxed at her sides, hands beside the thighs, calm face, eyes to camera.
+LEFT PANEL - WEARING: centred at x=25%, head top y=13%, soles y=92%. She stands square to camera, weight even, arms relaxed at her sides, hands beside the thighs, calm face, eyes to camera.
 RIGHT PANEL - STYLING: centred at x=75%, same scale and floor line, the same pose and the same outfit as the left woman.
 
-PHYSICS: the open cardigan fronts hang vertically under gravity; soft matte knit with clear cable texture; the satin skirt hangs straight in soft vertical folds and keeps its length; all four boots flat on the rug.
+PHYSICS: the open cardigan fronts hang vertically under gravity; the thin knit lies close to the body and drapes softly; the satin skirt hangs straight in soft vertical folds and keeps its length; all four feet flat on the floor.
 
-AVOID: text, logos, watermark, divider line, buttoned cardigan, cardigan worn backwards, brown or ivory clothing, mini skirt, skirt slit, necklace, bracelet, bare midriff, extra people, the two women looking different, warped hands, extra fingers, cropped feet, plastic skin.
+AVOID: text, logos, watermark, divider line, chunky, thick or cable knit, bulky sleeves, cropped cardigan, buttoned cardigan, cream or ivory top, brown clothing, rug, mini skirt, skirt slit, necklace, bracelet, extra people, the two women looking different, warped hands, extra fingers, cropped feet, plastic skin.
 ```
 
-### KF2 — 화이트 튜브탑 + 아래 단추 2개 (2,574자)
+### KF2 — 화이트 튜브탑 + 아래 단추 2개 (2,558자)
 ```
 Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
 
-ROOM (unchanged): seamless pale cool-grey matte wall (#D3CED0), wall-floor line at y=80%, low shaggy rug with horizontal black (#141214) and off-white (#E4E0E0) streaks, soft even frontal daylight 5200K.
+ROOM (unchanged): seamless clean white matte wall (#EDEDEB), wall-floor line at y=80%, smooth light-grey (#C9C9C7) matte microcement floor, soft even frontal daylight 5500K.
 
-LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, boot soles y=92%, standing square to camera, arms relaxed at her sides. Off-white scoop-neck tank tucked in; cherry-red (#9E1B23) cable-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; black satin maxi skirt, hem y=85.5%; black pointed-toe ankle boots; pearl studs.
+LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, soles y=92%, standing square to camera, arms relaxed at her sides. Pure white scoop-neck tank tucked in; baby-pink (#E8BDC7) thin smooth fine-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; light-grey satin maxi skirt, hem y=89%; silver ballet flats; pearl studs.
 
 RIGHT PANEL - STYLING: centred at x=75%, same scale and floor line, facing camera. Inner to outer:
 - The scoop-neck tank is GONE. She now wears a white (#F6F5F3) matte stretch-jersey strapless tube top: straight top edge across the upper bust (y=33%), lower edge 3cm above the belt (y=43.5%), a 3cm strip of bare skin between it and the belt, skin-tight, no straps.
-- The same cherry-red cardigan, now with only the LOWEST TWO buttons fastened (y=47.5% and y=50.5%); the five buttons above stay open, so the fronts part into an inverted V from the neckband down to the fastened buttons, the white tube top filling the V. Hem still at y=51.5%.
+- The same baby-pink cardigan, now with only the LOWEST TWO buttons fastened (y=47.5% and y=50.5%); the five buttons above stay open, so the fronts part into an inverted V from the neckband down to the fastened buttons, the white tube top filling the V. Hem still at y=51.5%.
 - Hands: both at the lowest button at hip height (y=50.5%); her right hand (camera-left) pinches the button, her left hand (camera-right) pushes the buttonhole edge over it; elbows bent close to the waist; head tilted down toward her hands.
-- Unchanged: black belt (y=45.5%), black satin maxi skirt (hem y=85.5%), black pointed-toe ankle boots, pearl studs, loose hair.
+- Unchanged: black belt (y=45.5%), light-grey satin maxi skirt (hem y=89%), silver ballet flats, pearl studs, loose hair.
 
-PHYSICS: the cardigan length is fixed at 52cm; above the fastened buttons the fronts fall open under gravity; the knit stretches slightly where the button is pulled; fingers grip the button; the satin skirt hangs straight and unchanged; boots flat on the rug.
+PHYSICS: the cardigan length is fixed at 52cm; above the fastened buttons the fronts fall open under gravity; the knit stretches slightly where the button is pulled; fingers grip the button; the satin skirt hangs straight and unchanged; feet flat on the floor.
 
-AVOID: text, divider line, any change to the left woman, scoop neckline or straps on the right woman, cardigan fully buttoned, cardigan worn backwards, wide bare stomach, brown clothing, necklace, extra fingers, warped hands, face change.
+AVOID: text, divider line, any change to the left woman, chunky or cable knit, scoop neckline or straps on the right woman, cardigan fully buttoned, cardigan worn backwards, wide bare stomach, brown clothing, necklace, extra fingers, warped hands, face change.
 ```
 
-### KF3 — 목 뒤로 넘기기 (2,693자)
+### KF3 — 목 뒤로 넘기기 (2,656자)
 ```
 Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
 
-ROOM (unchanged): seamless pale cool-grey matte wall (#D3CED0), wall-floor line at y=80%, low shaggy rug with horizontal black (#141214) and off-white (#E4E0E0) streaks, soft even frontal daylight 5200K.
+ROOM (unchanged): seamless clean white matte wall (#EDEDEB), wall-floor line at y=80%, smooth light-grey (#C9C9C7) matte microcement floor, soft even frontal daylight 5500K.
 
-LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, boot soles y=92%, standing square to camera, arms relaxed at her sides. Off-white scoop-neck tank tucked in; cherry-red (#9E1B23) cable-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; black satin maxi skirt, hem y=85.5%; black pointed-toe ankle boots; pearl studs.
+LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, soles y=92%, standing square to camera, arms relaxed at her sides. Pure white scoop-neck tank tucked in; baby-pink (#E8BDC7) thin smooth fine-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; light-grey satin maxi skirt, hem y=89%; silver ballet flats; pearl studs.
 
 RIGHT PANEL - STYLING: centred at x=75%, facing camera, eyes to camera. She lifts the cardigan's neckline up and back to button it behind her neck, halter style:
 - Hands at ear height (y=23%), one each side of her head, 8cm out from the ears. Each hand pinches one top front corner of the ribbed neckband (her right hand the corner with the top button, her left hand the corner with the top buttonhole) and draws it up and back toward the nape. Elbows bent sharply, pointing forward-out, both arms inside the right panel (x=55-96%).
 - Because the neckline is pulled up, the whole cardigan rides up 16cm: the two fastened buttons now sit at y=40% and y=43%, the hem at y=44%, leaving a 2cm sliver of bare skin above the belt; the whole belt and buckle show. The fronts stretch taut from her hands down to the fastened buttons in a deep V; four open white buttons run up the camera-left edge of the V. The white tube top (top edge y=33%) fills the V. Sleeves bunch a little at the elbows, cuffs stay at the wrists.
-- Unchanged: white strapless tube top, black belt (y=45.5%), black satin maxi skirt (hem y=85.5%), black pointed-toe ankle boots, pearl studs, hair behind her shoulders.
+- Unchanged: white strapless tube top, black belt (y=45.5%), light-grey satin maxi skirt (hem y=89%), silver ballet flats, pearl studs, hair behind her shoulders.
 
-PHYSICS: the cardigan is one 52cm garment: lifting its neckline raises its hem by the same 16cm; the stretched fronts are taut, the sleeves soft; skirt and belt never move; boots flat on the rug.
+PHYSICS: the cardigan is one 52cm garment: lifting its neckline raises its hem by the same 16cm; the stretched fronts are taut, the sleeves soft; skirt and belt never move; feet flat on the floor.
 
 AVOID: text, divider line, any change to the left woman, cardigan pulled over the head or taken off, hands hidden behind the head, buttons on her back, cardigan hem below the belt, arms crossing into the left panel, straps, extra fingers, face change.
 ```
 
-### KF4 — 뒤돌아 스카프 끼우기 (2,691자)
+### KF4 — 뒤돌아 스카프 끼우기 (2,656자)
 ```
 Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
 
-ROOM (unchanged): seamless pale cool-grey matte wall (#D3CED0), wall-floor line at y=80%, low shaggy rug with horizontal black (#141214) and off-white (#E4E0E0) streaks, soft even frontal daylight 5200K.
+ROOM (unchanged): seamless clean white matte wall (#EDEDEB), wall-floor line at y=80%, smooth light-grey (#C9C9C7) matte microcement floor, soft even frontal daylight 5500K.
 
-LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, boot soles y=92%, standing square to camera, arms relaxed at her sides. Off-white scoop-neck tank tucked in; cherry-red (#9E1B23) cable-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; black satin maxi skirt, hem y=85.5%; black pointed-toe ankle boots; pearl studs.
+LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, soles y=92%, standing square to camera, arms relaxed at her sides. Pure white scoop-neck tank tucked in; baby-pink (#E8BDC7) thin smooth fine-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; light-grey satin maxi skirt, hem y=89%; silver ballet flats; pearl studs.
 
 RIGHT PANEL - STYLING: now with her BACK to the camera, centred at x=75%, same scale and floor line, head facing the wall, all hair swept forward over her shoulders so the whole back is clear.
 - Halter: the cardigan's top front corners are buttoned together behind her neck with one white button at the nape (y=27%).
-- Open back: the cardigan back drops into a deep teardrop keyhole from the nape (y=28%) down to a point at mid-back (y=39.5%), 14cm wide at its widest (y=33%), edged by the 2cm ribbed band; inside it bare upper back and, at the tip, the straight top edge of the white tube top.
+- Open back: the cardigan back drops into a deep teardrop keyhole from the nape (y=28%) down to a point at mid-back (y=39.5%), 14cm wide at its widest (y=33%), edged by the 1.5cm ribbed band; inside it bare upper back and, at the tip, the straight top edge of the white tube top.
 - Scarf: she HOLDS a skinny white (#F4F3F6) silk-twill scarf with small black (#1E1E26) polka dots (7mm, 2.5cm apart), 8cm wide, 140cm long. Its middle is looped once around the knit gathered at the keyhole tip (y=39.5%); its two halves run down and out to her hands. Both hands at waist height (y=44%), 12cm either side of the spine, pulling the ends apart; elbows bent out, inside the right panel. The knit below the loop is cinched into soft gathers.
-- Cardigan back hem at y=44%, just above the belt; the black belt (y=45.5%) runs across the back. Black satin maxi skirt falling straight to y=85.5%, black pointed-toe ankle boots.
+- Cardigan back hem at y=44%, just above the belt; the black belt (y=45.5%) runs across the back. Light-grey satin maxi skirt falling straight to y=89%, silver ballet flats.
 
-PHYSICS: the silk is light and drapes softly; the scarf is pulled taut between the loop and her hands; the knit gathers toward the loop; skirt and belt never move; boots flat on the rug.
+PHYSICS: the silk is light and drapes softly; the scarf is pulled taut between the loop and her hands; the knit gathers toward the loop; skirt and belt never move; feet flat on the floor.
 
 AVOID: text, divider line, any change to the left woman, scarf at the front or around her neck, bow already tied, keyhole on the front, buttons down the back, hair covering the back, face visible, extra fingers.
 ```
 
-### KF5 — 리본 완성 (2,675자)
+### KF5 — 리본 완성 (2,640자)
 ```
 Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
 
-ROOM (unchanged): seamless pale cool-grey matte wall (#D3CED0), wall-floor line at y=80%, low shaggy rug with horizontal black (#141214) and off-white (#E4E0E0) streaks, soft even frontal daylight 5200K.
+ROOM (unchanged): seamless clean white matte wall (#EDEDEB), wall-floor line at y=80%, smooth light-grey (#C9C9C7) matte microcement floor, soft even frontal daylight 5500K.
 
-LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, boot soles y=92%, standing square to camera, arms relaxed at her sides. Off-white scoop-neck tank tucked in; cherry-red (#9E1B23) cable-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; black satin maxi skirt, hem y=85.5%; black pointed-toe ankle boots; pearl studs.
+LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, soles y=92%, standing square to camera, arms relaxed at her sides. Pure white scoop-neck tank tucked in; baby-pink (#E8BDC7) thin smooth fine-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; light-grey satin maxi skirt, hem y=89%; silver ballet flats; pearl studs.
 
 RIGHT PANEL - STYLING: her BACK to the camera, centred at x=75%, same scale and floor line, head facing the wall, all hair swept forward over her shoulders so the whole back is clear. Arms relaxed at her sides, hands beside the thighs.
 - Halter: the cardigan's top front corners are buttoned together behind her neck with one white button at the nape (y=27%).
-- Open back: the cardigan back drops into a deep teardrop keyhole from the nape (y=28%) down to a point at mid-back (y=39.5%), 14cm wide at its widest (y=33%), edged by the 2cm ribbed band; inside it bare upper back and, at the tip, the straight top edge of the white tube top.
+- Open back: the cardigan back drops into a deep teardrop keyhole from the nape (y=28%) down to a point at mid-back (y=39.5%), 14cm wide at its widest (y=33%), edged by the 1.5cm ribbed band; inside it bare upper back and, at the tip, the straight top edge of the white tube top.
 - Bow: a skinny white (#F4F3F6) silk-twill scarf with small black (#1E1E26) polka dots (7mm, 2.5cm apart), 8cm wide, is looped around the knit gathered at the keyhole tip (y=39.5%), and a 3cm vertical scarf band runs down to a neat bow at the centre back (knot y=41.5%): two 9cm loops spread sideways, two tails hang straight down over the skirt to y=54%. The knit around the loop is cinched into soft gathers.
-- Cardigan back hem at y=44%, just above the belt; the black belt (y=45.5%) runs across the back. Black satin maxi skirt falling straight to y=85.5%, black pointed-toe ankle boots.
+- Cardigan back hem at y=44%, just above the belt; the black belt (y=45.5%) runs across the back. Light-grey satin maxi skirt falling straight to y=89%, silver ballet flats.
 
-PHYSICS: the bow loops hold a soft rounded shape; the tails hang vertically under gravity and lie flat on the satin; skirt and belt never move; boots flat on the rug.
+PHYSICS: the bow loops hold a soft rounded shape; the tails hang vertically under gravity and lie flat on the satin; skirt and belt never move; feet flat on the floor.
 
 AVOID: text, divider line, any change to the left woman, bow tied on the belt or at the front, scarf around her neck, keyhole on the front, buttons down the back, hair covering the back, face visible, extra fingers.
 ```
 
-### KF6 — 최종 포즈 (2,804자)
+### KF6 — 최종 포즈 (2,767자)
 ```
 Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
 
-ROOM (unchanged): seamless pale cool-grey matte wall (#D3CED0), wall-floor line at y=80%, low shaggy rug with horizontal black (#141214) and off-white (#E4E0E0) streaks, soft even frontal daylight 5200K.
+ROOM (unchanged): seamless clean white matte wall (#EDEDEB), wall-floor line at y=80%, smooth light-grey (#C9C9C7) matte microcement floor, soft even frontal daylight 5500K.
 
-LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, boot soles y=92%, standing square to camera, arms relaxed at her sides. Off-white scoop-neck tank tucked in; cherry-red (#9E1B23) cable-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; black satin maxi skirt, hem y=85.5%; black pointed-toe ankle boots; pearl studs.
+LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, soles y=92%, standing square to camera, arms relaxed at her sides. Pure white scoop-neck tank tucked in; baby-pink (#E8BDC7) thin smooth fine-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; light-grey satin maxi skirt, hem y=89%; silver ballet flats; pearl studs.
 
 RIGHT PANEL - STYLING, final look: centred at x=75%, same scale and floor line. Her body turns toward the right edge of the frame and on past profile, so her BACK and right side face the camera; her head turns over her right shoulder to look into the lens, chin slightly down. Hair swept forward over her left shoulder.
-- New accessories: black (#121012) glossy acetate cat-eye sunglasses pushed up on top of her head like a headband (y=13.5%); thin silver hoop earrings, 5cm, instead of the pearl studs. Her right arm hangs at her side; the right hand at hip height (y=55%) HOLDS the thin strap of a silver (#C9CBCF) metallic leather half-moon mini bag, 24x13cm, hanging beside her right thigh (y=63-70%).
+- New accessories: black (#121012) glossy acetate cat-eye sunglasses pushed up on top of her head like a headband (y=13.5%); thin silver hoop earrings, 5cm, instead of the pearl studs. Her right arm hangs at her side; the right hand at hip height (y=55%) HOLDS the thin strap of a white (#F3F3F1) smooth leather half-moon mini bag, 24x13cm, hanging beside her right thigh (y=63-70%).
 - Seen on her back: one white button at the nape (y=27%); the teardrop keyhole from y=28% to its tip at y=39.5%, bare skin inside; a white (#F4F3F6) silk scarf with small black polka dots looped at the keyhole tip and tied in a bow at the centre back (knot y=41.5%), tails hanging to y=54%.
-- Outfit unchanged: cherry-red (#9E1B23) cable-knit cardigan worn halter-style and cropped, hem at y=44%, a 2cm sliver of skin above the belt; lowest two buttons fastened at the front; white strapless tube top; black belt (y=45.5%), black satin maxi skirt (hem y=85.5%), black pointed-toe ankle boots.
+- Outfit unchanged: baby-pink (#E8BDC7) thin fine-knit cardigan worn halter-style and cropped, hem at y=44%, a 2cm sliver of skin above the belt; lowest two buttons fastened at the front; white strapless tube top; black belt (y=45.5%), light-grey satin maxi skirt (hem y=89%), silver ballet flats.
 
-PHYSICS: the bag's weight pulls its strap straight down; the scarf tails hang vertically; the satin skirt swings slightly from the turn but keeps its length; both boots on the rug, weight on her left leg.
+PHYSICS: the bag's weight pulls its strap straight down; the scarf tails hang vertically; the satin skirt swings slightly from the turn but keeps its length; both feet on the floor, weight on her left leg.
 
 AVOID: text, divider line, any change to the left woman, sunglasses over the eyes, bag worn crossbody, black bag, bag on the floor, bow at the front, keyhole on the front, hair covering the back, pearl studs, extra fingers, face change.
 ```
