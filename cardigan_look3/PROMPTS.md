@@ -95,25 +95,25 @@ PHYSICS: the cardigan length is fixed at 52cm; above the fastened buttons the fr
 AVOID: text, divider line, any change to the left woman, chunky or cable knit, scoop neckline or straps on the right woman, cardigan fully buttoned, cardigan worn backwards, wide bare stomach, brown clothing, necklace, extra fingers, warped hands, face change.
 ```
 
-### KF3 — 목 뒤로 넘기기 (2,971자)
+### KF3 — 목 뒤로 넘기기 (2,936자)
+이미지: `@image1` = KF2 결과, `@image2` = 모델 레퍼런스, `@image3` = `kf3_pose_ref.png` (원본 10.9초, 얼굴 흐림·글자 제거)
 ```
-Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
+Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. @image3 = POSE REFERENCE for the right woman only: copy exactly how the cardigan is held and shaped in @image3 (hands, wide-open neckline, deep V, raised hem above the belt); ignore its colours, skirt, room and person. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
 
 ROOM (unchanged): seamless clean white matte wall (#EDEDEB), wall-floor line at y=80%, smooth light-grey (#C9C9C7) matte microcement floor, soft even frontal daylight 5500K.
 
 LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, soles y=92%, standing square to camera, arms relaxed at her sides. Pure white scoop-neck tank tucked in; baby-pink (#E8BDC7) thin smooth fine-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; light-grey satin maxi skirt, hem y=89%; silver ballet flats; pearl studs.
 
-RIGHT PANEL - STYLING: centred at x=75%, facing camera, eyes to camera. She draws the two top front corners of the cardigan toward the back of her neck to button them there, halter style:
-- Hands: each hand pinches ONLY the small 3cm tip of one top front corner of the neckband between thumb and index finger (right hand: the tip with the top button; left hand: the tip with its buttonhole) and holds it just beside the jaw below the ear (y=24%), 6cm out from the face. Elbows bent, pointing down and out at chest height, arms kept inside the right panel (x=56-94%).
-- The back of the neckband stays flat on the back of her neck; the cardigan shoulders stay on her shoulders; NO fabric rises above the shoulders or behind the head.
-- From each hand the front edge runs in a straight taut diagonal down across the chest to the two fastened buttons (y=40% and y=43%), forming a deep V; four open white buttons run along the camera-left edge of the V.
-- Pulling the neckline up has lifted the whole cardigan 16cm: hem now at y=44%, ABOVE the belt, a 2cm sliver of bare skin between hem and belt, the whole belt and buckle visible. Cuffs stay at the wrists.
-- Inside the V: the strapless white (#F6F5F3) tube top, top edge straight across the upper bust (y=33%); bare collarbones and neck above it, no straps, no necklace.
+RIGHT PANEL - STYLING: centred at x=75%, facing camera, eyes to camera, exactly the pose of @image3:
+- Both hands raised to ear height (y=22%), each 10cm out from the ear, pinching the cardigan's two top front corners (right hand: the corner with the top button; left hand: the corner with its buttonhole). These corners are part of the cardigan's front edges, not a separate strip.
+- The neckline is stretched wide open: the cardigan's shoulders slide down onto her upper arms, baring her neck, collarbones and the tops of her shoulders. From each hand the front edge falls in a straight taut line down across the chest to the two fastened buttons (y=40% and y=43%), making one deep V; four open white buttons run down the camera-left edge of the V.
+- The lift has raised the whole cardigan 16cm: hem at y=44%, ABOVE the belt; the whole belt and buckle show, with a 2cm sliver of skin above the belt. Sleeves still cover the arms to the wrists; elbows out at shoulder height, inside the right panel (x=54-96%).
+- Inside the V: strapless white (#F6F5F3) tube top, straight top edge across the upper bust (y=33%); no straps, no necklace.
 - Unchanged: black belt (y=45.5%), light-grey satin maxi skirt (hem y=89%), silver ballet flats, pearl studs, hair behind her shoulders.
 
-PHYSICS: the cardigan is one 52cm garment: lifting its neckline raises its hem by the same 16cm; only the front edges are taut, the sleeves soft; skirt and belt never move; feet flat on the floor.
+PHYSICS: the cardigan is one 52cm garment: lifting its corners raises its hem by the same 16cm; the front edges are taut, the rest soft; skirt and belt never move; feet flat on the floor.
 
-AVOID: text, divider line, any change to the left woman, hood, fabric framing or covering the head, cardigan pulled over the head or taken off, collar raised behind the neck, cardigan hem covering the belt, tank top, straps, necklace, arms leaving the panel, extra fingers, face change.
+AVOID: text, divider line, any change to the left woman, separate fabric strip or scarf in her hands, hood, crew neckline still closed, cardigan hem covering the belt, tank top, straps, necklace, extra fingers, face change.
 ```
 
 ### KF4 — 뒤돌아 스카프 끼우기 (2,656자)
