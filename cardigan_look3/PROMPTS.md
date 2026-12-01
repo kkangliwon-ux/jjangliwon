@@ -95,7 +95,7 @@ PHYSICS: the cardigan length is fixed at 52cm; above the fastened buttons the fr
 AVOID: text, divider line, any change to the left woman, chunky or cable knit, scoop neckline or straps on the right woman, cardigan fully buttoned, cardigan worn backwards, wide bare stomach, brown clothing, necklace, extra fingers, warped hands, face change.
 ```
 
-### KF3 — 목 뒤로 넘기기 (2,656자)
+### KF3 — 목 뒤로 넘기기 (2,971자)
 ```
 Photoreal vertical 9:16 split-screen fashion still, 2k. @image1 = the previous frame: keep its room, camera, framing, light, scale and the ENTIRE LEFT PANEL exactly; change only the RIGHT woman as written. @image2 = identity reference: use the woman from @image2 for face and body only; ignore her outfit, jewellery, background and any text. Two equal panels, no divider line. y = % of frame height from the top, x = % of frame width.
 
@@ -103,14 +103,17 @@ ROOM (unchanged): seamless clean white matte wall (#EDEDEB), wall-floor line at 
 
 LEFT PANEL - WEARING (unchanged, frozen): centred at x=25%, head top y=13%, soles y=92%, standing square to camera, arms relaxed at her sides. Pure white scoop-neck tank tucked in; baby-pink (#E8BDC7) thin smooth fine-knit crew-neck cardigan, seven white buttons, fully UNBUTTONED, hem y=51.5%; slim black leather belt, silver buckle, y=45.5%; light-grey satin maxi skirt, hem y=89%; silver ballet flats; pearl studs.
 
-RIGHT PANEL - STYLING: centred at x=75%, facing camera, eyes to camera. She lifts the cardigan's neckline up and back to button it behind her neck, halter style:
-- Hands at ear height (y=23%), one each side of her head, 8cm out from the ears. Each hand pinches one top front corner of the ribbed neckband (her right hand the corner with the top button, her left hand the corner with the top buttonhole) and draws it up and back toward the nape. Elbows bent sharply, pointing forward-out, both arms inside the right panel (x=55-96%).
-- Because the neckline is pulled up, the whole cardigan rides up 16cm: the two fastened buttons now sit at y=40% and y=43%, the hem at y=44%, leaving a 2cm sliver of bare skin above the belt; the whole belt and buckle show. The fronts stretch taut from her hands down to the fastened buttons in a deep V; four open white buttons run up the camera-left edge of the V. The white tube top (top edge y=33%) fills the V. Sleeves bunch a little at the elbows, cuffs stay at the wrists.
-- Unchanged: white strapless tube top, black belt (y=45.5%), light-grey satin maxi skirt (hem y=89%), silver ballet flats, pearl studs, hair behind her shoulders.
+RIGHT PANEL - STYLING: centred at x=75%, facing camera, eyes to camera. She draws the two top front corners of the cardigan toward the back of her neck to button them there, halter style:
+- Hands: each hand pinches ONLY the small 3cm tip of one top front corner of the neckband between thumb and index finger (right hand: the tip with the top button; left hand: the tip with its buttonhole) and holds it just beside the jaw below the ear (y=24%), 6cm out from the face. Elbows bent, pointing down and out at chest height, arms kept inside the right panel (x=56-94%).
+- The back of the neckband stays flat on the back of her neck; the cardigan shoulders stay on her shoulders; NO fabric rises above the shoulders or behind the head.
+- From each hand the front edge runs in a straight taut diagonal down across the chest to the two fastened buttons (y=40% and y=43%), forming a deep V; four open white buttons run along the camera-left edge of the V.
+- Pulling the neckline up has lifted the whole cardigan 16cm: hem now at y=44%, ABOVE the belt, a 2cm sliver of bare skin between hem and belt, the whole belt and buckle visible. Cuffs stay at the wrists.
+- Inside the V: the strapless white (#F6F5F3) tube top, top edge straight across the upper bust (y=33%); bare collarbones and neck above it, no straps, no necklace.
+- Unchanged: black belt (y=45.5%), light-grey satin maxi skirt (hem y=89%), silver ballet flats, pearl studs, hair behind her shoulders.
 
-PHYSICS: the cardigan is one 52cm garment: lifting its neckline raises its hem by the same 16cm; the stretched fronts are taut, the sleeves soft; skirt and belt never move; feet flat on the floor.
+PHYSICS: the cardigan is one 52cm garment: lifting its neckline raises its hem by the same 16cm; only the front edges are taut, the sleeves soft; skirt and belt never move; feet flat on the floor.
 
-AVOID: text, divider line, any change to the left woman, cardigan pulled over the head or taken off, hands hidden behind the head, buttons on her back, cardigan hem below the belt, arms crossing into the left panel, straps, extra fingers, face change.
+AVOID: text, divider line, any change to the left woman, hood, fabric framing or covering the head, cardigan pulled over the head or taken off, collar raised behind the neck, cardigan hem covering the belt, tank top, straps, necklace, arms leaving the panel, extra fingers, face change.
 ```
 
 ### KF4 — 뒤돌아 스카프 끼우기 (2,656자)
