@@ -257,3 +257,23 @@ CHANGE:
 
 AVOID: text, border, blurred face, normal open cardigan, crew neckline, halter strap or straps on the top, tank top, more or fewer than six visible buttons, buttons fastened above y=39%, cardigan covering the belt, rug, black bag, boots, mini skirt, cable knit, brown clothing, necklace, sunglasses over the eyes, extra fingers.
 ```
+
+
+### KF6 편집 모드 (권장)
+가디건 홀터 구조가 생성 모드에서는 계속 일반 가디건으로 바뀌어서, 원본 프레임의 가디건을 **직접 핑크로, 튜브탑을 흰색으로 칠한 바탕**(`kf6_base_pink.png`)을 만들고 앱의 **편집** 기능으로 나머지만 바꿈.
+- 앱에서 `kf6_base_pink.png`를 열고 **편집** → `@image2` = `identity_face.png`
+- 모델은 lite보다 상위 모델(Seedream 5.5 등)을 권장
+```
+Edit this photo. Keep the pink cardigan EXACTLY as it is: same halter shape wrapped behind the neck, same deep V, same six buttons in the same places (four open on the left edge of the V, two fastened at the centre), same cropped hem above the belt, same white strapless top inside the V. Do not redraw or reshape the cardigan.
+
+Change only:
+1. Face and hair: the woman in @image2 (face and hair only), soft smile, eyes to camera; black cat-eye sunglasses pushed up on her head; thin silver hoop earrings.
+2. Belt: slim black leather with a small silver buckle.
+3. Skirt: light-grey satin maxi skirt with a silvery sheen, from the belt to just above the floor.
+4. Shoes: silver metallic ballet flats; no boots, no tights.
+5. Bag: white smooth leather half-moon mini bag on the same thin strap.
+6. Background: plain white wall and smooth light-grey concrete floor; remove the rug and wall outlets; fill the blurred edges naturally.
+7. Clean the dark outline around the cardigan so the knit edge looks natural.
+
+Photoreal, vertical 9:16, full body from head to toe, soft even daylight. No text.
+```
