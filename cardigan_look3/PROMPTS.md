@@ -296,3 +296,24 @@ SCENE: plain white matte wall, smooth light-grey concrete floor, wall-floor line
 
 AVOID: ribbed or cable knit, straps or a neck strap on the top, halter-neck top, tank top, cardigan buttoned higher than the waist, normal wide-open cardigan, cardigan covering the belt, crew neckline, chunky knit, brown, boots, mini skirt, black bag, necklace, sunglasses over the eyes, text, extra fingers.
 ```
+
+
+### KF5.5 새로 생성 — 옆모습 (KF6와 같은 조합) (2,200자)
+이미지: `@image1` = `identity_face.png` (얼굴·머리만), `@image2` = `kf55_base.png` (원본 13.6초). "halter" 단어 없이 보이는 모습만 묘사, 니트 결은 KF6 결과에 맞춤.
+```
+Photoreal vertical 9:16 full-body fashion photo, 2k. One woman, head to toe, centred: head top at 13% of the frame height, soles at 92%. @image1 = her face and hair only (long dark-brown soft waves, centre part); take nothing else from @image1. @image2 = pose and garment-shape reference: copy her pose, body angle, the open back with the scarf bow, and the bag hold from @image2; ignore its colours, face, skirt, shoes and background.
+
+POSE: body in profile facing the right edge of the frame, turned a little further away so part of her back faces the camera; head turned over her right shoulder, looking into the lens, chin slightly down. Hair swept forward over her far shoulder so the back stays visible. Her right arm hangs straight; the right hand holds the thin strap of a white smooth leather half-moon mini bag, the bag hanging beside her right knee.
+
+CARDIGAN (exactly as seen from this side): baby-pink (#E8BDC7) soft fine knit with a subtle fine vertical rib, long slim sleeves to the wrists. On her back: one white button at the nape, and below it a large teardrop-shaped open back from just under the nape to mid-back, bare skin inside, the straight top edge of a white strapless tube top at its lower tip. A white silk scarf with small black polka dots is tied in a small bow at the centre back just under the open back, two tails hanging down to the hips. Cropped hem 2cm above the belt. The cardigan's buttons are on her front, not on her back.
+
+LOWER: slim black leather belt; light-grey (#BFC1C6) satin bias-cut maxi skirt from the belt to 6cm above the floor, fluid, silvery sheen; silver metallic ballet flats.
+
+ACCESSORIES: black glossy cat-eye sunglasses pushed up on top of her head; thin silver 5cm hoop earrings; no necklace.
+
+SCENE: plain white matte wall, smooth light-grey concrete floor, wall-floor line at 80% of the frame height, no rug. Soft even frontal daylight, soft shadows under the feet.
+
+AVOID: straps or a neck strap, halter-neck top, buttons down the back, cardigan worn backwards, hair covering the back, bow at the front, chunky or cable knit, brown, boots, mini skirt, black bag, bag on the floor, necklace, sunglasses over the eyes, text, extra fingers.
+```
+
+합성: `keyframes/KF6_composite.png` (왼쪽 = KF3 2차 결과의 왼쪽, 오른쪽 = `KF6_single_fixed.png`)
