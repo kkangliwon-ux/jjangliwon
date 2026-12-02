@@ -361,3 +361,28 @@ KEEP: baby-pink fine-knit cardigan, buttons on her front only, one white button 
 
 AVOID: knot or bow, both hands at the back, scarf stretched sideways, scarf around the neck, buttons down the back, square cutout, wide white top in the open back, black hair, hoop earrings, hair covering the back, extra fingers, twisted arms, text.
 ```
+
+
+### KF4 클로즈업 — 원본 11.27초 그대로 재현 (1,910자)
+분할 화면이 아닌 전체 화면 클로즈업 컷(원본도 이 구간은 클로즈업). 이미지: `@image1` = `kf4_closeup_base.png` (원본 11.27초, 자막 잘라내고 9:16), `@image2` = `keyframes/KF5_single.png` (색·소재 참고)
+```
+Photoreal vertical 9:16 close-up fashion photo, 2k. Recreate @image1 EXACTLY: the same zoomed-in back view from the upper back to mid-thigh, the same camera angle, crop and scale, the same body position, the same arm and hand positions, the same finger grip, the same scarf path and the same knit folds. Change only colours and materials as listed. @image2 = colour and material reference for the outfit only (pink knit, white tube top, black belt, grey satin skirt); ignore its pose and framing.
+
+KEEP EXACTLY FROM @image1:
+- The open back at the top of the frame with bare skin, narrowing to its tip; the knit gathered toward the spine below it.
+- The skinny polka-dot scarf: a thin twisted strand comes out of the tip of the open back and runs straight down the spine, under the gathered knit, to her right hand.
+- Her right arm (camera-right) bent behind her back; the right hand at the small of her back at belt height, thumb and index finger pinching the scarf strand and pulling it down.
+- Her left arm (camera-left) hanging down beside her hip, the left hand at upper-thigh height pinching the other scarf end.
+- Two loose scarf ends hanging straight down below the hands. No knot, no bow.
+
+CHANGE ONLY:
+- Cardigan: baby pink (#E8BDC7) soft fine knit with a subtle fine vertical rib, no cables; same shape, folds and sleeves.
+- Tube top showing inside the open back: white (#F6F5F3) instead of black.
+- Belt: slim black leather.
+- Skirt: light-grey (#BFC1C6) satin with a soft silvery sheen instead of the cream croc leather; long, falling straight down past the bottom of the frame.
+- Scarf: keep it white with small black polka dots.
+- Background: plain white matte wall, soft even daylight.
+- Remove the ring from her left hand. Natural nails.
+
+AVOID: text, captions, logos, wider framing, full body, face, knot or bow, cable knit, brown, black top, cream leather skirt, extra fingers, warped hands.
+```
