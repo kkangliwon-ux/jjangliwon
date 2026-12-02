@@ -277,3 +277,23 @@ Change only:
 
 Photoreal, vertical 9:16, full body from head to toe, soft even daylight. No text.
 ```
+
+
+### KF6 새로 생성 (편집 대신) (2,161자)
+"halter"라는 단어가 튜브탑에 홀터 끈을 만들어서 빼고, 정면에서 보이는 모습(깊은 V, 맨 아래 단추 2개만 잠김, 크롭 기장)만 묘사.
+이미지: `@image1` = `identity_face.png`, `@image2` = `kf6_base_pink.png` (자세·가디건 모양 참고)
+```
+Photoreal vertical 9:16 full-body fashion photo, 2k. One woman standing facing the camera, head to toe, centred: head top at 13% of the frame height, soles at 92%. @image1 = her face and hair only (long dark-brown soft waves, centre part); take nothing else from @image1. @image2 = pose and cardigan-shape reference: copy her pose, the bag hold and the cardigan's deep narrow V and cropped length from @image2; ignore its colours, face, skirt, shoes and background.
+
+CARDIGAN (exactly as seen from the front): baby-pink (#E8BDC7) thin smooth fine-knit cardigan, long slim sleeves to the wrists, shoulders fully covered. Very deep, narrow V opening: its two edges start high at the sides of her neck and run straight down to meet low at the waist. ONLY the lowest two buttons are fastened, at the waist. Above them the V stays open, and four white buttons sit along the camera-left edge of the V. Six buttons visible in total. Cropped hem 2cm above the belt, a thin sliver of skin showing.
+
+TOP: inside the V, a plain white strapless bandeau tube top with a straight top edge across the upper bust. Bare neck and collarbones. Nothing around the neck.
+
+LOWER: slim black leather belt with a small silver buckle; light-grey (#BFC1C6) satin bias-cut maxi skirt from the belt to 6cm above the floor, fluid, silvery sheen; silver metallic ballet flats, toes peeking out.
+
+ACCESSORIES: black glossy cat-eye sunglasses pushed up on top of her head; thin silver 5cm hoop earrings; no necklace. Her right hand holds the thin strap of a white smooth leather half-moon mini bag at chest height on her left shoulder; the bag hangs at her left hip.
+
+SCENE: plain white matte wall, smooth light-grey concrete floor, wall-floor line at 80% of the frame height, no baseboard clutter, no rug. Soft even frontal daylight, soft shadows under the feet. Calm soft smile, eyes to camera.
+
+AVOID: straps or a neck strap on the top, halter-neck top, tank top, cardigan buttoned higher than the waist, normal wide-open cardigan, cardigan covering the belt, crew neckline, chunky or cable knit, brown, boots, mini skirt, black bag, necklace, sunglasses over the eyes, text, extra fingers.
+```
