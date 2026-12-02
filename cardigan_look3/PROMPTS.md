@@ -386,3 +386,70 @@ CHANGE ONLY:
 
 AVOID: text, captions, logos, wider framing, full body, face, knot or bow, cable knit, brown, black top, cream leather skirt, extra fingers, warped hands.
 ```
+
+
+## 6. 영상 프롬프트 (3클립, 총 10초)
+
+| 클립 | 이미지 (@image1 → @image2 → @image3) | 길이 | 내용 |
+|---|---|---|---|
+| A | KF1 → KF2 → KF3 | 3초 | 0.4s 스냅(튜브탑) → 아래 단추 2개 → 목선 들어 올리기 |
+| B | KF3 → KF4 → KF5 | 4초 | 뒷목 단추 → 180° 뒤돌기 → 1.6s 스냅(스카프) → 허리로 통과 → 리본 |
+| C | KF5 → KF5.5 → KF6 | 3초 | 0.3s 스냅(선글라스·후프·가방 + 옆모습) → 정면으로 돌기 |
+
+- 이미지는 모두 합성본(`keyframes/*_composite.png`). KF1~KF3는 아직 확정 전.
+- 클립끼리 키프레임이 겹쳐서(KF3, KF5) 이어 붙일 때 끊기지 않음. 프롬프트 강화 끄기.
+
+### 클립 A (2,118자)
+```
+Reference video, 9:16 split screen, Duration 3 seconds. @image1 is the exact opening frame, @image2 the frame at 0.4s, @image3 the exact closing frame; match each exactly. Locked tripod, two equal panels, the same woman in both, same room and light; framing never changes. Prompt enhancement off.
+SNAP: exactly one instant change at 0.4s on the RIGHT panel only - one crisp 2-3 frame snap with slight motion blur; wall, light and LEFT panel continue uninterrupted. Not a scene cut, no reframing.
+LEFT PANEL - WEARING: frozen exactly as in @image1 for all 3 seconds; only breathing and blinks. White tank, pink cardigan fully unbuttoned, black belt, grey satin maxi skirt, silver flats.
+
+RIGHT PANEL - STYLING:
+0.0-0.4s: standing still exactly as in @image1, same outfit as the left woman.
+0.4s SNAP, as in @image2: the white tank is replaced by a white strapless tube top; both hands are at the lowest cardigan button at hip height.
+0.4-1.4s: she fastens the lowest button (right hand pinches the button, left hand pushes the buttonhole edge over it), then the button just above it, 3cm higher. Above them the fronts stay open in a V showing the tube top. Head tilted down to her hands.
+1.4-2.0s: both hands slide up the two front edges, 25cm, to the top corners of the neckband.
+2.0-3.0s: each hand pinches one top corner and lifts it up and back to ear height, 10cm out from each ear; the neckline stretches wide open, the cardigan shoulders slide onto her upper arms, the front edges become a taut deep V down to the two fastened buttons, and the whole cardigan rides up 16cm so its hem clears the belt. She looks at the camera. Ending exactly as in @image3.
+
+PHYSICS: the cardigan is one 52cm garment; when its neckline is lifted, its hem rises by the same amount. Thin knit, soft folds; the satin skirt hangs straight and never changes length; feet stay flat on the floor.
+
+AVOID: scene cuts, reframing, light change, left panel moving or changing, morphing, objects appearing by themselves, hood shape, cardigan pulled over the head, straps on the tube top, skirt length change, extra fingers, face change, text.
+```
+
+### 클립 B (2,178자)
+```
+Reference video, 9:16 split screen, Duration 4 seconds. @image1 is the exact opening frame, @image2 the frame at 1.6s, @image3 the exact closing frame; match each exactly. Locked tripod, two equal panels, the same woman in both, same room and light; framing never changes. Prompt enhancement off.
+SNAP: exactly one instant change at 1.6s on the RIGHT panel only - one crisp 2-3 frame snap with slight motion blur; wall, light and LEFT panel continue uninterrupted. Not a scene cut, no reframing.
+LEFT PANEL - WEARING: frozen exactly as in @image1 for all 4 seconds; only breathing and blinks.
+
+RIGHT PANEL - STYLING:
+0.0-0.8s: from @image1, she brings both top corners behind her neck and fastens the top button at the nape, hands briefly behind her neck, then lowers her arms to her sides.
+0.8-1.6s: she turns on the spot to her right, 180 degrees, in small steps, until her back faces the camera; with one hand she sweeps her hair forward over her left shoulder. The back is revealed: one white button at the nape and a teardrop open back from the nape to mid-back.
+1.6s SNAP, as in @image2: a white polka-dot scarf is now looped around the knit at the tip of the open back; her hands are at the small of her back holding its two halves, the long ends hanging down over the skirt.
+1.6-2.6s: threading - her right hand pulls the scarf strand straight down along the spine, under the gathered knit, toward her waist; her left hand pulls the other end down beside her hip. The knit gathers toward the spine.
+2.6-3.6s: both hands at the centre back tie a knot, then a small bow just above the cardigan hem, and pull the loops snug.
+3.6-4.0s: her hands drop to her sides; the two tails hang straight down over the skirt. Ending exactly as in @image3.
+
+PHYSICS: light silk drapes and its ends swing then settle vertically; the knit gathers toward the knot; the satin skirt sways slightly during the turn but keeps its length; feet stay on the floor.
+
+AVOID: scene cuts, reframing, left panel moving, morphing, scarf appearing by itself outside the snap, bow at the side or front, buttons down the back, hair covering the back, skirt length change, extra fingers, twisted arms, text.
+```
+
+### 클립 C (2,039자)
+```
+Reference video, 9:16 split screen, Duration 3 seconds. @image1 is the exact opening frame, @image2 the frame at 0.3s, @image3 the exact closing frame; match each exactly. Locked tripod, two equal panels, the same woman in both, same room and light; framing never changes. Prompt enhancement off.
+SNAP: exactly one instant change at 0.3s on the RIGHT panel only - one crisp 2-3 frame snap with slight motion blur; wall, light and LEFT panel continue uninterrupted. Not a scene cut, no reframing.
+LEFT PANEL - WEARING: frozen exactly as in @image1 for all 3 seconds; only breathing and blinks.
+
+RIGHT PANEL - STYLING:
+0.0-0.3s: standing still with her back to the camera, exactly as in @image1.
+0.3s SNAP, as in @image2: black cat-eye sunglasses pushed up on her head, thin silver hoop earrings, and her right hand holds the thin strap of a white half-moon mini bag beside her right thigh; she now stands in a three-quarter back view facing the right edge of the frame, head turned over her right shoulder, looking into the lens. Open back and polka-dot bow stay visible.
+0.3-1.4s: she holds the look with a soft smile, a gentle hip sway; the bag swings 5cm and settles.
+1.4-2.4s: she turns smoothly to her left to face the camera, feet stepping round in place; during the turn her right hand lifts the bag strap up onto her left shoulder.
+2.4-3.0s: she settles facing the camera, right hand holding the strap at chest height, the bag at her left hip; the deep V front shows the white tube top and the two fastened buttons at the waist. Calm smile, eyes to camera. Ending exactly as in @image3.
+
+PHYSICS: the bag's weight keeps its strap taut and vertical; the scarf tails swing with the turn and settle; the satin skirt flares slightly and settles at the same length; feet stay on the floor.
+
+AVOID: scene cuts, reframing, left panel moving, morphing, sunglasses or bag appearing outside the snap, sunglasses over the eyes, bag worn crossbody, buttons down the back, bow at the front, skirt length change, extra fingers, face change, text.
+```
