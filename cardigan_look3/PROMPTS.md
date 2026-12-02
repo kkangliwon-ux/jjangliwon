@@ -453,3 +453,47 @@ PHYSICS: the bag's weight keeps its strap taut and vertical; the scarf tails swi
 
 AVOID: scene cuts, reframing, left panel moving, morphing, sunglasses or bag appearing outside the snap, sunglasses over the eyes, bag worn crossbody, buttons down the back, bow at the front, skirt length change, extra fingers, face change, text.
 ```
+
+
+### 클립 B 분할 (B 대신 사용)
+첫 시도(KF4→KF5, 5초)에서 스카프가 등에서 빠져 줄넘기처럼 들리고 트임이 네모로 넓어짐 → B를 둘로 나누고 매는 동작을 최소화.
+
+| 클립 | 이미지 | 길이 |
+|---|---|---|
+| B1 | KF3 → KF4 | 3초 (2.2초 스냅) |
+| B2 | KF4 → KF5 | 2초 (연속, 손동작만) |
+
+B2도 실패하면 편집에서 KF4 0.5초 → KF5로 점프컷 (원본도 이 구간은 점프컷).
+
+#### 클립 B1 (1,702자)
+```
+Reference video, 9:16 split screen, Duration 3 seconds. @image1 is the exact opening frame, @image2 the exact closing frame; match both exactly. Locked tripod, two equal panels, the same woman in both, same room and light; framing never changes. Prompt enhancement off.
+SNAP: exactly one instant change at 2.2s on the RIGHT panel only - one crisp 2-3 frame snap with slight motion blur; wall, light and LEFT panel continue uninterrupted. Not a scene cut, no reframing.
+LEFT PANEL - WEARING: frozen exactly as in @image1 for all 3 seconds; only breathing and blinks.
+
+RIGHT PANEL - STYLING:
+0.0-0.8s: from @image1, she brings the two top corners she is holding behind her neck and fastens them with the top button at the nape, hands briefly behind her neck, then lowers her arms to her sides.
+0.8-2.2s: she turns on the spot to her right, 180 degrees, in small steps, until her back faces the camera; with one hand she sweeps her hair forward over her left shoulder. The back is revealed: one white button at the nape and a teardrop open back from the nape to mid-back, bare skin inside.
+2.2s SNAP, as in @image2: a white polka-dot scarf is now looped around the knit at the tip of the open back; her hands are at the small of her back holding its two halves, the long ends hanging down over the skirt. Hold still to 3.0s, ending exactly as in @image2.
+
+PHYSICS: the cardigan length never changes; the satin skirt sways slightly during the turn and settles; feet stay on the floor.
+
+AVOID: scene cuts, reframing, left panel moving, morphing, scarf appearing before the snap, cardigan worn backwards, buttons down the back, square cutout, hair covering the back, skirt length change, extra fingers, text.
+```
+
+#### 클립 B2 (1,604자)
+```
+Reference video, 9:16 split screen, Duration 2 seconds. @image1 is the exact opening frame, @image2 the exact closing frame; match both exactly. Locked tripod, two equal panels, the same woman in both, same room and light. ONE CONTINUOUS TAKE, no cut. Prompt enhancement off.
+LEFT PANEL - WEARING: frozen exactly as in @image1 for both seconds; only breathing and blinks.
+
+RIGHT PANEL - STYLING (back to the camera the whole time):
+0.0-0.3s: exactly as in @image1: the polka-dot scarf is looped at the tip of the teardrop open back, her hands at the small of her back holding its two halves just below the loop.
+0.3-1.4s: small hand movements only, 10cm at most: her fingers fold each half into a loop and pull the knot snug, forming a small bow on the spine just above the cardigan hem. The scarf stays attached at the tip of the open back the whole time; the bow never moves away from the spine.
+1.4-2.0s: she lets go and lowers both hands to her sides; the two tails fall straight down over the skirt. Ending exactly as in @image2.
+
+KEEP FIXED THE WHOLE TIME: the teardrop open back with bare skin and only a thin edge of the white tube top at its tip; the nape button; cardigan length and hem; belt; skirt; feet; hair position.
+
+PHYSICS: light silk; the loops hold a soft rounded shape; tails swing a little and settle vertically; the knit gathers at the knot; nothing else moves.
+
+AVOID: scarf leaving the back, scarf held out to the sides, scarf like a rope, open back widening, wide white top showing, square cutout, bow at the side, body turning, left panel moving, morphing, extra fingers, text.
+```
