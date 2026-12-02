@@ -340,3 +340,24 @@ KEEP: baby-pink fine-knit cardigan, buttons on her front only, one white button 
 
 AVOID: finished bow, scarf stretched sideways, scarf around the neck, buttons down the back, square cutout, wide white top in the open back, black straight hair, hair covering the back, hands hidden, extra fingers, twisted arms, text.
 ```
+
+
+### KF4 v2 — 스카프를 허리 쪽으로 통과시키는 중 (원본 11.27초 그대로) (2,240자)
+이미지: `@image1` = `keyframes/KF5_single.png`, `@image2` = `identity_face.png`, `@image3` = `kf4_pose_ref_v2.png` (원본 11.27초, 자막 잘라냄)
+```
+Photoreal vertical 9:16 full-body fashion photo, 2k. One woman seen from the back, the whole body inside the frame: head top at 13% of the frame height, both feet on the floor at 92%, centred.
+@image1 = BASE: keep her outfit, framing, the teardrop open back with the single nape button, the cropped cardigan, belt, skirt, shoes, wall and floor exactly as in @image1.
+@image2 = HAIR ONLY: long dark-brown hair with soft loose waves.
+@image3 = ACTION REFERENCE: copy the arm positions, hand positions and the scarf path EXACTLY as in @image3; ignore its colours, skirt and background.
+
+THE ACTION (copy @image3 exactly) - she is threading the scarf down through the back toward her waist:
+- A skinny white silk scarf with small black polka dots comes out of the bottom tip of the open back and passes down under the knit gathered at the spine, toward the waist. Above her hand it is a thin twisted strand running straight down the spine line.
+- Her RIGHT arm (camera-right) bends behind her back; the right hand is at the small of her back at belt height, on the spine, thumb and index finger pinching that strand where it comes out under the cardigan hem and pulling it down.
+- Her LEFT arm (camera-left) hangs straight down beside her hip, slightly behind her; the left hand at upper-thigh height pinches the other end of the scarf and pulls it down.
+- Below the hands, two loose scarf ends hang straight down over the satin skirt to above the knee. No knot, no bow yet.
+- The gathered knit above the hem is pulled slightly toward the spine by the scarf.
+
+KEEP: baby-pink fine-knit cardigan, buttons on her front only, one white button at the nape, teardrop open back with bare skin and only a thin edge of the white strapless tube top at its tip; slim black belt; light-grey satin maxi skirt; silver ballet flats; tiny pearl stud earrings; plain white wall, light-grey floor; soft even daylight. Hair swept forward over her left shoulder so the whole back stays visible; face not visible.
+
+AVOID: knot or bow, both hands at the back, scarf stretched sideways, scarf around the neck, buttons down the back, square cutout, wide white top in the open back, black hair, hoop earrings, hair covering the back, extra fingers, twisted arms, text.
+```
