@@ -320,3 +320,23 @@ AVOID: twisted torso, bow at the side or hip, square or rectangular back cutout,
 ```
 
 합성: `keyframes/KF6_composite.png` (왼쪽 = KF3 2차 결과의 왼쪽, 오른쪽 = `KF6_single_fixed.png`)
+
+
+### KF4 다시 — 스카프 매는 중 (1인) (1,799자)
+이미지: `@image1` = `keyframes/KF5_single.png` (전신 구도·옷 바탕), `@image2` = `identity_face.png` (머리만), `@image3` = `kf4_pose_ref.png` (원본 12.1초 손동작)
+```
+Photoreal vertical 9:16 full-body fashion photo, 2k. One woman seen from the back, the whole body inside the frame: head top at 13% of the frame height, both feet on the floor at 92%, centred.
+@image1 = BASE: keep her outfit, framing, standing pose, the teardrop open back with the single nape button, the cropped cardigan, belt, skirt, shoes, wall and floor exactly as in @image1.
+@image2 = HAIR ONLY: give her this long dark-brown hair with soft loose waves.
+@image3 = HAND-ACTION reference: copy how the hands hold the scarf at the small of the back in @image3; ignore its colours, skirt and background.
+
+CHANGE ONLY THIS FROM @image1 - the scarf is being tied, not finished:
+- A white silk scarf with small black polka dots is looped once around the knit gathered at the tip of the open back, on the spine line.
+- Both her arms are bent behind her back. Her hands are at the small of her back, 8cm either side of the spine, just above the cardigan hem; each hand pinches one half of the scarf just below the loop, starting the knot.
+- The two long scarf ends hang straight down from her hands over the satin skirt to mid-thigh.
+- No finished bow yet.
+
+KEEP: baby-pink fine-knit cardigan, buttons on her front only, one white button at the nape, teardrop open back with bare skin and only a thin edge of the white strapless tube top at its tip; slim black belt; light-grey satin maxi skirt; silver ballet flats; plain white wall, light-grey floor; soft even daylight. Hair swept forward over her left shoulder so the whole back stays visible; face not visible.
+
+AVOID: finished bow, scarf stretched sideways, scarf around the neck, buttons down the back, square cutout, wide white top in the open back, black straight hair, hair covering the back, hands hidden, extra fingers, twisted arms, text.
+```
